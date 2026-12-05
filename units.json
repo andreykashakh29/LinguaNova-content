@@ -1,0 +1,17 @@
+[
+  { "id": "r-a1-park", "lvl": "A1", "t": "В парке", "e": "🌳",
+    "w": "park|парк|🌳; bench|скамейка|🪑; tree|дерево|🌲; flower|цветок|🌸; grass|трава|🌱; lake|озеро|🏞️; bird|птица|🐦; walk|гулять|🚶; picnic|пикник|🧺; sun|солнце|☀️",
+    "p": "Let's go to the park.|Пойдёмте в парк.; I like to walk here.|Мне нравится здесь гулять.; Look at that bird!|Посмотрите на ту птицу!; The flowers are beautiful.|Цветы красивые.; Can we sit on the bench?|Можно сесть на скамейку?; We have a picnic by the lake.|У нас пикник у озера." },
+  { "id": "r-a2-hair", "lvl": "A2", "t": "Парикмахерская", "e": "💇",
+    "w": "haircut|стрижка|✂️; hairdresser|парикмахер|💇; trim|подровнять|✂️; shave|брить|🪒; style|укладка|💁; short|короткий|📏; long|длинный|📐; appointment|запись|📅; wash|мыть|🚿; mirror|зеркало|🪞",
+    "p": "I would like a haircut, please.|Я хотел бы подстричься, пожалуйста.; Just a trim, please.|Только подровнять, пожалуйста.; Not too short on the sides.|Не слишком коротко по бокам.; Do I need an appointment?|Нужна ли запись?; How much is a haircut?|Сколько стоит стрижка?; Thank you, I like it.|Спасибо, мне нравится." },
+  { "id": "r-a2-gifts", "lvl": "A2", "t": "Праздники и подарки", "e": "🎁",
+    "w": "birthday|день рождения|🎂; gift|подарок|🎁; card|открытка|💌; party|вечеринка|🎉; celebrate|праздновать|🥳; wish|желание|🌠; surprise|сюрприз|😲; guest|гость|🧑; invite|приглашать|📨; congratulations|поздравляю|👏",
+    "p": "Happy birthday!|С днём рождения!; This gift is for you.|Этот подарок для вас.; Thank you, it's a lovely surprise.|Спасибо, это приятный сюрприз.; We are having a party on Saturday.|Мы устраиваем вечеринку в субботу.; I wish you good health and happiness.|Желаю вам здоровья и счастья.; Congratulations on your new job!|Поздравляю с новой работой!" },
+  { "id": "r-b1-studio", "lvl": "B1", "t": "Мастерская художника", "e": "🎨",
+    "w": "canvas|холст|🖼️; brush|кисть|🖌️; palette|палитра|🎨; easel|мольберт|🧑‍🎨; sketchbook|альбом для эскизов|📓; charcoal|уголь|⚫; watercolor|акварель|💧; oil paint|масляная краска|🛢️; pencil|карандаш|✏️; shade|оттенок|🌗",
+    "p": "I prepare the canvas before I paint.|Я готовлю холст перед тем, как рисовать.; She mixes colors on the palette.|Она смешивает цвета на палитре.; I always carry a sketchbook with me.|Я всегда ношу с собой альбом для эскизов.; Watercolor dries very quickly.|Акварель сохнет очень быстро.; This shade is too dark for the sky.|Этот оттенок слишком тёмный для неба.; Could you recommend a good brush for details?|Не могли бы вы посоветовать хорошую кисть для деталей?" },
+  { "id": "r-b2-motivation", "lvl": "B2", "t": "Психология: мотивация", "e": "🔥",
+    "w": "motivation|мотивация|🔥; intrinsic|внутренний|💎; extrinsic|внешний|🏆; reward|награда|🎖️; procrastination|прокрастинация|⏳; willpower|сила воли|💪; habit|привычка|🔁; goal setting|постановка целей|🎯; persistence|упорство|🧗; self-discipline|самодисциплина|🧘",
+    "p": "Intrinsic motivation comes from within.|Внутренняя мотивация идёт изнутри.; External rewards can reduce interest in a task.|Внешние награды могут снизить интерес к задаче.; Procrastination is often linked to fear of failure.|Прокрастинация часто связана со страхом неудачи.; Small habits are easier to maintain than big changes.|Маленькие привычки поддерживать легче, чем большие перемены.; Clear goals increase persistence.|Ясные цели повышают упорство.; Willpower is limited when we are tired.|Сила воли ограничена, когда мы устали." }
+]
