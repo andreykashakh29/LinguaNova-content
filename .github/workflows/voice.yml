@@ -1,0 +1,52 @@
+name: Озвучка новых уроков (EN + RU)
+
+# Когда в units.json / courses.json появляются новые слова, фразы или диалоги — они озвучиваются
+# автоматически (английский: Kokoro, русский: Piper) и попадают в voice/extra/. Приложение подтягивает их само.
+on:
+  push:
+    paths: ['units.json', 'courses.json']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: voice-extra
+
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Что нового
+        id: need
+        run: |
+          python3 - <<'PY'
+          import sys, json, os
+          sys.path.insert(0, 'tools')
+          import voicepack as v
+          en, ru = v.collect('.')
+          be = set(json.load(open('voice/base-en.json', encoding='utf8'))); br = set(json.load(open('voice/base-ru.json', encoding='utf8')))
+          have = lambda d: set(k for n in range(64) for k in (json.load(open(f'voice/extra/{d}/s{n}.json', encoding='utf8')) if os.path.exists(f'voice/extra/{d}/s{n}.json') else {}))
+          ne = len([t for t in en if t not in be and t not in have('af_heart')]); nr = len([t for t in ru if t not in br and t not in have('ru')])
+          print('новых EN:', ne, 'RU:', nr)
+          open(os.environ['GITHUB_OUTPUT'], 'a').write('count=%d\n' % (ne + nr))
+          PY
+      - if: steps.need.outputs.count != '0'
+        run: sudo apt-get install -y -qq ffmpeg && pip install kokoro-onnx soundfile piper-tts numpy
+      - if: steps.need.outputs.count != '0'
+        name: Модели голосов
+        run: |
+          B=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          curl -sL -o kokoro-v1.0.onnx $B/kokoro-v1.0.onnx
+          curl -sL -o voices-v1.0.bin $B/voices-v1.0.bin
+          P=https://huggingface.co/rhasspy/piper-voices/resolve/main/ru/ru_RU/irina/medium
+          curl -sL -o ru_RU-irina-medium.onnx $P/ru_RU-irina-medium.onnx
+          curl -sL -o ru_RU-irina-medium.onnx.json $P/ru_RU-irina-medium.onnx.json
+      - if: steps.need.outputs.count != '0'
+        run: python3 tools/voicepack.py delta --content .
+      - name: Сохранить озвучку
+        if: steps.need.outputs.count != '0'
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          git add voice/extra; git diff --cached --quiet || (git commit -m "Озвучка новых уроков (авто)" && git pull --rebase -q && git push -q)
