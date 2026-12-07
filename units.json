@@ -1,17 +1,1210 @@
 [
-  { "id": "r-a1-park", "lvl": "A1", "t": "В парке", "e": "🌳",
-    "w": "park|парк|🌳; bench|скамейка|🪑; tree|дерево|🌲; flower|цветок|🌸; grass|трава|🌱; lake|озеро|🏞️; bird|птица|🐦; walk|гулять|🚶; picnic|пикник|🧺; sun|солнце|☀️",
-    "p": "Let's go to the park.|Пойдёмте в парк.; I like to walk here.|Мне нравится здесь гулять.; Look at that bird!|Посмотрите на ту птицу!; The flowers are beautiful.|Цветы красивые.; Can we sit on the bench?|Можно сесть на скамейку?; We have a picnic by the lake.|У нас пикник у озера." },
-  { "id": "r-a2-hair", "lvl": "A2", "t": "Парикмахерская", "e": "💇",
-    "w": "haircut|стрижка|✂️; hairdresser|парикмахер|💇; trim|подровнять|✂️; shave|брить|🪒; style|укладка|💁; short|короткий|📏; long|длинный|📐; appointment|запись|📅; wash|мыть|🚿; mirror|зеркало|🪞",
-    "p": "I would like a haircut, please.|Я хотел бы подстричься, пожалуйста.; Just a trim, please.|Только подровнять, пожалуйста.; Not too short on the sides.|Не слишком коротко по бокам.; Do I need an appointment?|Нужна ли запись?; How much is a haircut?|Сколько стоит стрижка?; Thank you, I like it.|Спасибо, мне нравится." },
-  { "id": "r-a2-gifts", "lvl": "A2", "t": "Праздники и подарки", "e": "🎁",
-    "w": "birthday|день рождения|🎂; gift|подарок|🎁; card|открытка|💌; party|вечеринка|🎉; celebrate|праздновать|🥳; wish|желание|🌠; surprise|сюрприз|😲; guest|гость|🧑; invite|приглашать|📨; congratulations|поздравляю|👏",
-    "p": "Happy birthday!|С днём рождения!; This gift is for you.|Этот подарок для вас.; Thank you, it's a lovely surprise.|Спасибо, это приятный сюрприз.; We are having a party on Saturday.|Мы устраиваем вечеринку в субботу.; I wish you good health and happiness.|Желаю вам здоровья и счастья.; Congratulations on your new job!|Поздравляю с новой работой!" },
-  { "id": "r-b1-studio", "lvl": "B1", "t": "Мастерская художника", "e": "🎨",
-    "w": "canvas|холст|🖼️; brush|кисть|🖌️; palette|палитра|🎨; easel|мольберт|🧑‍🎨; sketchbook|альбом для эскизов|📓; charcoal|уголь|⚫; watercolor|акварель|💧; oil paint|масляная краска|🛢️; pencil|карандаш|✏️; shade|оттенок|🌗",
-    "p": "I prepare the canvas before I paint.|Я готовлю холст перед тем, как рисовать.; She mixes colors on the palette.|Она смешивает цвета на палитре.; I always carry a sketchbook with me.|Я всегда ношу с собой альбом для эскизов.; Watercolor dries very quickly.|Акварель сохнет очень быстро.; This shade is too dark for the sky.|Этот оттенок слишком тёмный для неба.; Could you recommend a good brush for details?|Не могли бы вы посоветовать хорошую кисть для деталей?" },
-  { "id": "r-b2-motivation", "lvl": "B2", "t": "Психология: мотивация", "e": "🔥",
-    "w": "motivation|мотивация|🔥; intrinsic|внутренний|💎; extrinsic|внешний|🏆; reward|награда|🎖️; procrastination|прокрастинация|⏳; willpower|сила воли|💪; habit|привычка|🔁; goal setting|постановка целей|🎯; persistence|упорство|🧗; self-discipline|самодисциплина|🧘",
-    "p": "Intrinsic motivation comes from within.|Внутренняя мотивация идёт изнутри.; External rewards can reduce interest in a task.|Внешние награды могут снизить интерес к задаче.; Procrastination is often linked to fear of failure.|Прокрастинация часто связана со страхом неудачи.; Small habits are easier to maintain than big changes.|Маленькие привычки поддерживать легче, чем большие перемены.; Clear goals increase persistence.|Ясные цели повышают упорство.; Willpower is limited when we are tired.|Сила воли ограничена, когда мы устали." }
+ {
+  "id": "r-a1-park",
+  "lvl": "A1",
+  "t": "В парке",
+  "e": "🌳",
+  "w": "park|парк|🌳; bench|скамейка|🪑; tree|дерево|🌲; flower|цветок|🌸; grass|трава|🌱; lake|озеро|🏞️; bird|птица|🐦; walk|гулять|🚶; picnic|пикник|🧺; sun|солнце|☀️",
+  "p": "Let's go to the park.|Пойдёмте в парк.; I like to walk here.|Мне нравится здесь гулять.; Look at that bird!|Посмотрите на ту птицу!; The flowers are beautiful.|Цветы красивые.; Can we sit on the bench?|Можно сесть на скамейку?; We have a picnic by the lake.|У нас пикник у озера."
+ },
+ {
+  "id": "r-a2-hair",
+  "lvl": "A2",
+  "t": "Парикмахерская",
+  "e": "💇",
+  "w": "haircut|стрижка|✂️; hairdresser|парикмахер|💇; trim|подровнять|✂️; shave|брить|🪒; style|укладка|💁; short|короткий|📏; long|длинный|📐; appointment|запись|📅; wash|мыть|🚿; mirror|зеркало|🪞",
+  "p": "I would like a haircut, please.|Я хотел бы подстричься, пожалуйста.; Just a trim, please.|Только подровнять, пожалуйста.; Not too short on the sides.|Не слишком коротко по бокам.; Do I need an appointment?|Нужна ли запись?; How much is a haircut?|Сколько стоит стрижка?; Thank you, I like it.|Спасибо, мне нравится."
+ },
+ {
+  "id": "r-a2-gifts",
+  "lvl": "A2",
+  "t": "Праздники и подарки",
+  "e": "🎁",
+  "w": "birthday|день рождения|🎂; gift|подарок|🎁; card|открытка|💌; party|вечеринка|🎉; celebrate|праздновать|🥳; wish|желание|🌠; surprise|сюрприз|😲; guest|гость|🧑; invite|приглашать|📨; congratulations|поздравляю|👏",
+  "p": "Happy birthday!|С днём рождения!; This gift is for you.|Этот подарок для вас.; Thank you, it's a lovely surprise.|Спасибо, это приятный сюрприз.; We are having a party on Saturday.|Мы устраиваем вечеринку в субботу.; I wish you good health and happiness.|Желаю вам здоровья и счастья.; Congratulations on your new job!|Поздравляю с новой работой!"
+ },
+ {
+  "id": "r-b1-studio",
+  "lvl": "B1",
+  "t": "Мастерская художника",
+  "e": "🎨",
+  "w": "canvas|холст|🖼️; brush|кисть|🖌️; palette|палитра|🎨; easel|мольберт|🧑‍🎨; sketchbook|альбом для эскизов|📓; charcoal|уголь|⚫; watercolor|акварель|💧; oil paint|масляная краска|🛢️; pencil|карандаш|✏️; shade|оттенок|🌗",
+  "p": "I prepare the canvas before I paint.|Я готовлю холст перед тем, как рисовать.; She mixes colors on the palette.|Она смешивает цвета на палитре.; I always carry a sketchbook with me.|Я всегда ношу с собой альбом для эскизов.; Watercolor dries very quickly.|Акварель сохнет очень быстро.; This shade is too dark for the sky.|Этот оттенок слишком тёмный для неба.; Could you recommend a good brush for details?|Не могли бы вы посоветовать хорошую кисть для деталей?"
+ },
+ {
+  "id": "r-b2-motivation",
+  "lvl": "B2",
+  "t": "Психология: мотивация",
+  "e": "🔥",
+  "w": "motivation|мотивация|🔥; intrinsic|внутренний|💎; extrinsic|внешний|🏆; reward|награда|🎖️; procrastination|прокрастинация|⏳; willpower|сила воли|💪; habit|привычка|🔁; goal setting|постановка целей|🎯; persistence|упорство|🧗; self-discipline|самодисциплина|🧘",
+  "p": "Intrinsic motivation comes from within.|Внутренняя мотивация идёт изнутри.; External rewards can reduce interest in a task.|Внешние награды могут снизить интерес к задаче.; Procrastination is often linked to fear of failure.|Прокрастинация часто связана со страхом неудачи.; Small habits are easier to maintain than big changes.|Маленькие привычки поддерживать легче, чем большие перемены.; Clear goals increase persistence.|Ясные цели повышают упорство.; Willpower is limited when we are tired.|Сила воли ограничена, когда мы устали."
+ },
+ {
+  "id": "r-a1-01",
+  "lvl": "A1",
+  "t": "Школа и класс",
+  "e": "🏫",
+  "w": "school|школа|; class|класс|; teacher|учитель|; student|ученик|; desk|парта|; book|книга|; pen|ручка|; notebook|тетрадь|; board|доска|; lesson|урок|",
+  "p": "This is my school.|Это моя школа.; The teacher is in the class.|Учитель в классе.; Open your book, please.|Откройте книгу, пожалуйста.; I have a pen and a notebook.|У меня есть ручка и тетрадь.; The lesson starts at nine.|Урок начинается в девять."
+ },
+ {
+  "id": "r-a1-02",
+  "lvl": "A1",
+  "t": "Спальня",
+  "e": "🛏️",
+  "w": "bed|кровать|; pillow|подушка|; blanket|одеяло|; lamp|лампа|; wardrobe|шкаф|; mirror|зеркало|; carpet|ковёр|; window|окно|; curtain|штора|; alarm clock|будильник|",
+  "p": "I sleep in my bedroom.|Я сплю в своей спальне.; The bed is very comfortable.|Кровать очень удобная.; Turn off the lamp, please.|Выключите лампу, пожалуйста.; My clothes are in the wardrobe.|Моя одежда в шкафу.; The alarm clock rings at seven.|Будильник звонит в семь."
+ },
+ {
+  "id": "r-a1-03",
+  "lvl": "A1",
+  "t": "Ванная комната",
+  "e": "🛁",
+  "w": "bathroom|ванная|; shower|душ|; soap|мыло|; towel|полотенце|; toothbrush|зубная щётка|; toothpaste|зубная паста|; toilet|туалет|; sink|раковина|; shampoo|шампунь|; water|вода|",
+  "p": "I take a shower every morning.|Я принимаю душ каждое утро.; Where is the towel?|Где полотенце?; I brush my teeth twice a day.|Я чищу зубы два раза в день.; The water is hot.|Вода горячая.; I need some soap.|Мне нужно мыло."
+ },
+ {
+  "id": "r-a1-04",
+  "lvl": "A1",
+  "t": "Гостиная",
+  "e": "🛋️",
+  "w": "living room|гостиная|; sofa|диван|; armchair|кресло|; table|стол|; TV|телевизор|; shelf|полка|; picture|картина|; clock|часы|; floor|пол|; door|дверь|",
+  "p": "We watch TV in the living room.|Мы смотрим телевизор в гостиной.; The sofa is big and soft.|Диван большой и мягкий.; There is a picture on the wall.|На стене висит картина.; Please close the door.|Пожалуйста, закройте дверь.; The books are on the shelf.|Книги на полке."
+ },
+ {
+  "id": "r-a1-05",
+  "lvl": "A1",
+  "t": "Магазин продуктов",
+  "e": "🛒",
+  "w": "shop|магазин|; bread|хлеб|; milk|молоко|; cheese|сыр|; eggs|яйца|; butter|масло|; rice|рис|; sugar|сахар|; salt|соль|; basket|корзина|",
+  "p": "I go to the shop every day.|Я хожу в магазин каждый день.; I need bread and milk.|Мне нужны хлеб и молоко.; How much is the cheese?|Сколько стоит сыр?; Do you have eggs?|У вас есть яйца?; I take a basket.|Я беру корзину."
+ },
+ {
+  "id": "r-a1-06",
+  "lvl": "A1",
+  "t": "Завтрак",
+  "e": "🍳",
+  "w": "breakfast|завтрак|; toast|тост|; jam|джем|; porridge|каша|; coffee|кофе|; tea|чай|; juice|сок|; omelette|омлет|; honey|мёд|; cereal|хлопья|",
+  "p": "I have breakfast at eight.|Я завтракаю в восемь.; I like toast with jam.|Я люблю тост с джемом.; Tea or coffee?|Чай или кофе?; She eats porridge in the morning.|Она ест кашу по утрам.; Can I have some juice?|Можно мне сока?"
+ },
+ {
+  "id": "r-a1-07",
+  "lvl": "A1",
+  "t": "Обед и ужин",
+  "e": "🍲",
+  "w": "lunch|обед|; dinner|ужин|; soup|суп|; salad|салат|; meat|мясо|; fish|рыба|; potato|картофель|; pasta|паста|; plate|тарелка|; fork|вилка|",
+  "p": "What is for dinner?|Что на ужин?; I eat lunch at one o'clock.|Я обедаю в час.; The soup is delicious.|Суп очень вкусный.; Pass me a plate, please.|Передайте мне тарелку, пожалуйста.; We eat dinner together.|Мы ужинаем вместе."
+ },
+ {
+  "id": "r-a1-08",
+  "lvl": "A1",
+  "t": "Напитки",
+  "e": "🥤",
+  "w": "water|вода|; milk|молоко|; lemonade|лимонад|; beer|пиво|; wine|вино|; cola|кола|; ice|лёд|; cup|чашка|; glass|стакан|; bottle|бутылка|",
+  "p": "A glass of water, please.|Стакан воды, пожалуйста.; I don't drink coffee.|Я не пью кофе.; Do you want some ice?|Хотите льда?; This bottle is empty.|Эта бутылка пустая.; I would like a cup of tea.|Я хотел бы чашку чая."
+ },
+ {
+  "id": "r-a1-09",
+  "lvl": "A1",
+  "t": "Сладости и десерты",
+  "e": "🍰",
+  "w": "cake|торт|; cookie|печенье|; chocolate|шоколад|; ice cream|мороженое|; candy|конфета|; pie|пирог|; sweet|сладкий|; dessert|десерт|; cream|крем|; sugar|сахар|",
+  "p": "I love chocolate cake.|Я обожаю шоколадный торт.; Do you want some ice cream?|Хотите мороженое?; The cookies are very sweet.|Печенье очень сладкое.; What is for dessert?|Что на десерт?; She makes a nice apple pie.|Она печёт вкусный яблочный пирог."
+ },
+ {
+  "id": "r-a1-10",
+  "lvl": "A1",
+  "t": "Мясо и рыба",
+  "e": "🥩",
+  "w": "chicken|курица|; beef|говядина|; pork|свинина|; sausage|колбаса|; ham|ветчина|; salmon|лосось|; tuna|тунец|; shrimp|креветки|; steak|стейк|; grill|гриль|",
+  "p": "I eat chicken with rice.|Я ем курицу с рисом.; He doesn't eat meat.|Он не ест мясо.; The fish is fresh.|Рыба свежая.; We cook steak on the grill.|Мы готовим стейк на гриле.; I like salmon with lemon.|Я люблю лосось с лимоном."
+ },
+ {
+  "id": "r-a1-11",
+  "lvl": "A1",
+  "t": "Числа до 100",
+  "e": "🔢",
+  "w": "ten|десять|; twenty|двадцать|; thirty|тридцать|; forty|сорок|; fifty|пятьдесят|; sixty|шестьдесят|; seventy|семьдесят|; eighty|восемьдесят|; ninety|девяносто|; hundred|сто|",
+  "p": "I am thirty years old.|Мне тридцать лет.; There are fifty people here.|Здесь пятьдесят человек.; It costs ninety dollars.|Это стоит девяносто долларов.; One hundred percent.|Сто процентов.; My number is forty-five.|Мой номер сорок пять."
+ },
+ {
+  "id": "r-a1-12",
+  "lvl": "A1",
+  "t": "Деньги и цены",
+  "e": "💵",
+  "w": "money|деньги|; price|цена|; cheap|дешёвый|; expensive|дорогой|; pay|платить|; cash|наличные|; card|карта|; change|сдача|; dollar|доллар|; coin|монета|",
+  "p": "How much is it?|Сколько это стоит?; It is too expensive.|Это слишком дорого.; Can I pay by card?|Могу я заплатить картой?; Here is your change.|Вот ваша сдача.; I have no cash.|У меня нет наличных."
+ },
+ {
+  "id": "r-a1-13",
+  "lvl": "A1",
+  "t": "Который час?",
+  "e": "🕐",
+  "w": "hour|час|; minute|минута|; second|секунда|; morning|утро|; afternoon|день|; evening|вечер|; night|ночь|; early|рано|; late|поздно|; clock|часы|",
+  "p": "What time is it?|Который час?; It is half past two.|Сейчас половина третьего.; I am late for work.|Я опаздываю на работу.; See you in the evening.|Увидимся вечером.; The shop opens at nine.|Магазин открывается в девять."
+ },
+ {
+  "id": "r-a1-14",
+  "lvl": "A1",
+  "t": "Адрес и телефон",
+  "e": "📞",
+  "w": "address|адрес|; street|улица|; number|номер|; phone|телефон|; email|электронная почта|; city|город|; country|страна|; name|имя|; surname|фамилия|; age|возраст|",
+  "p": "What is your address?|Каков ваш адрес?; I live on Green Street.|Я живу на Зелёной улице.; What is your phone number?|Какой у вас номер телефона?; My email is on the card.|Моя почта указана на карточке.; How old are you?|Сколько вам лет?"
+ },
+ {
+  "id": "r-a1-15",
+  "lvl": "A1",
+  "t": "Страны и национальности",
+  "e": "🌍",
+  "w": "Russia|Россия|; America|Америка|; England|Англия|; France|Франция|; Germany|Германия|; Italy|Италия|; China|Китай|; Spain|Испания|; Turkey|Турция|; Japan|Япония|",
+  "p": "I am from Russia.|Я из России.; She is from France.|Она из Франции.; I want to visit Italy.|Я хочу посетить Италию.; He lives in Germany.|Он живёт в Германии.; Where are you from?|Откуда вы?"
+ },
+ {
+  "id": "r-a1-16",
+  "lvl": "A1",
+  "t": "Языки",
+  "e": "🗣️",
+  "w": "language|язык|; English|английский|; Russian|русский|; French|французский|; German|немецкий|; Spanish|испанский|; speak|говорить|; understand|понимать|; learn|учить|; word|слово|",
+  "p": "I speak a little English.|Я немного говорю по-английски.; Do you speak Russian?|Вы говорите по-русски?; I don't understand.|Я не понимаю.; Please speak slowly.|Пожалуйста, говорите медленно.; I learn new words every day.|Я учу новые слова каждый день."
+ },
+ {
+  "id": "r-a1-17",
+  "lvl": "A1",
+  "t": "Офис",
+  "e": "🏢",
+  "w": "office|офис|; desk|рабочий стол|; computer|компьютер|; boss|начальник|; colleague|коллега|; meeting|встреча|; paper|бумага|; printer|принтер|; work|работа|; job|должность|",
+  "p": "I work in an office.|Я работаю в офисе.; My boss is very kind.|Мой начальник очень добрый.; We have a meeting at ten.|У нас встреча в десять.; I need some paper for the printer.|Мне нужна бумага для принтера.; My colleague helps me.|Мой коллега мне помогает."
+ },
+ {
+  "id": "r-a1-18",
+  "lvl": "A1",
+  "t": "Обувь и аксессуары",
+  "e": "👟",
+  "w": "shoes|туфли|; boots|ботинки|; sneakers|кроссовки|; sandals|сандалии|; socks|носки|; hat|шляпа|; scarf|шарф|; gloves|перчатки|; belt|ремень|; bag|сумка|",
+  "p": "I need new shoes.|Мне нужна новая обувь.; These boots are warm.|Эти ботинки тёплые.; She wears a red scarf.|Она носит красный шарф.; Where is my bag?|Где моя сумка?; Put on your hat and gloves.|Наденьте шапку и перчатки."
+ },
+ {
+  "id": "r-a1-19",
+  "lvl": "A1",
+  "t": "Дети и игрушки",
+  "e": "🧸",
+  "w": "child|ребёнок|; baby|малыш|; toy|игрушка|; doll|кукла|; ball|мяч|; puzzle|пазл|; game|игра|; play|играть|; kindergarten|детский сад|; story|сказка|",
+  "p": "The children play in the garden.|Дети играют в саду.; The baby is sleeping.|Малыш спит.; I have a new toy.|У меня новая игрушка.; Let's play a game.|Давайте поиграем в игру.; Mother reads a story to the child.|Мама читает ребёнку сказку."
+ },
+ {
+  "id": "r-a1-20",
+  "lvl": "A1",
+  "t": "Простой спорт",
+  "e": "⚽",
+  "w": "sport|спорт|; football|футбол|; tennis|теннис|; swimming|плавание|; running|бег|; team|команда|; player|игрок|; win|победить|; lose|проиграть|; match|матч|",
+  "p": "I like sport.|Я люблю спорт.; He plays football every Sunday.|Он играет в футбол каждое воскресенье.; I go swimming on Monday.|Я хожу плавать в понедельник.; Our team wins!|Наша команда побеждает!; The match is tomorrow.|Матч завтра."
+ },
+ {
+  "id": "r-a1-21",
+  "lvl": "A1",
+  "t": "Музыка",
+  "e": "🎵",
+  "w": "music|музыка|; song|песня|; singer|певец|; guitar|гитара|; piano|пианино|; drum|барабан|; sing|петь|; dance|танцевать|; concert|концерт|; radio|радио|",
+  "p": "I love music.|Я люблю музыку.; She sings a beautiful song.|Она поёт красивую песню.; He plays the guitar.|Он играет на гитаре.; Let's dance!|Давайте танцевать!; We go to a concert.|Мы идём на концерт."
+ },
+ {
+  "id": "r-a1-22",
+  "lvl": "A1",
+  "t": "Кино и телевизор",
+  "e": "🎬",
+  "w": "film|фильм|; cinema|кинотеатр|; ticket|билет|; actor|актёр|; actress|актриса|; series|сериал|; funny|смешной|; scary|страшный|; watch|смотреть|; popcorn|попкорн|",
+  "p": "Let's go to the cinema.|Давайте пойдём в кино.; Two tickets, please.|Два билета, пожалуйста.; This film is very funny.|Этот фильм очень смешной.; I watch a series in the evening.|Вечером я смотрю сериал.; I like popcorn.|Я люблю попкорн."
+ },
+ {
+  "id": "r-a1-23",
+  "lvl": "A1",
+  "t": "Компьютер и телефон",
+  "e": "💻",
+  "w": "computer|компьютер|; phone|телефон|; screen|экран|; keyboard|клавиатура|; mouse|мышка|; internet|интернет|; message|сообщение|; photo|фото|; call|звонок|; battery|батарея|",
+  "p": "I use a computer every day.|Я пользуюсь компьютером каждый день.; My phone battery is low.|Батарея моего телефона разряжена.; Send me a message.|Отправьте мне сообщение.; I take a lot of photos.|Я делаю много фотографий.; Is there internet here?|Здесь есть интернет?"
+ },
+ {
+  "id": "r-a1-24",
+  "lvl": "A1",
+  "t": "Светофор и дорога",
+  "e": "🚦",
+  "w": "road|дорога|; car|машина|; bus|автобус|; bike|велосипед|; traffic light|светофор|; red|красный|; green|зелёный|; stop|остановка|; cross|переходить|; crossing|переход|",
+  "p": "Stop at the red light.|Остановитесь на красный свет.; Cross the road carefully.|Переходите дорогу осторожно.; The bus stop is near.|Автобусная остановка рядом.; I go by bike.|Я езжу на велосипеде.; The light is green.|Горит зелёный."
+ },
+ {
+  "id": "r-a1-25",
+  "lvl": "A1",
+  "t": "Море и пляж",
+  "e": "🏖️",
+  "w": "sea|море|; beach|пляж|; sand|песок|; wave|волна|; sun|солнце|; umbrella|зонт|; swim|плавать|; shell|ракушка|; boat|лодка|; island|остров|",
+  "p": "I love the sea.|Я люблю море.; We swim every day.|Мы плаваем каждый день.; The sand is hot.|Песок горячий.; Look at that boat!|Посмотрите на ту лодку!; The beach is empty.|Пляж пустой."
+ },
+ {
+  "id": "r-a1-26",
+  "lvl": "A1",
+  "t": "Лес и горы",
+  "e": "⛰️",
+  "w": "forest|лес|; mountain|гора|; river|река|; hill|холм|; path|тропа|; stone|камень|; snow|снег|; tent|палатка|; fire|костёр|; camp|лагерь|",
+  "p": "We walk in the forest.|Мы гуляем в лесу.; The mountain is very high.|Гора очень высокая.; There is snow on the top.|На вершине лежит снег.; We make a fire.|Мы разжигаем костёр.; Our tent is near the river.|Наша палатка у реки."
+ },
+ {
+  "id": "r-a1-27",
+  "lvl": "A1",
+  "t": "Праздники",
+  "e": "🎉",
+  "w": "holiday|праздник|; Christmas|Рождество|; New Year|Новый год|; Easter|Пасха|; present|подарок|; tree|ёлка|; candle|свеча|; guest|гость|; fireworks|фейерверк|; wish|пожелание|",
+  "p": "Happy New Year!|С Новым годом!; Merry Christmas!|С Рождеством!; We have guests today.|Сегодня у нас гости.; I give her a present.|Я дарю ей подарок.; The fireworks are beautiful.|Фейерверк прекрасен."
+ },
+ {
+  "id": "r-a1-28",
+  "lvl": "A1",
+  "t": "Мебель",
+  "e": "🪑",
+  "w": "chair|стул|; table|стол|; sofa|диван|; bed|кровать|; shelf|полка|; lamp|лампа|; cupboard|буфет|; drawer|ящик|; stool|табурет|; bookcase|книжный шкаф|",
+  "p": "Sit on the chair.|Садитесь на стул.; The table is in the kitchen.|Стол стоит на кухне.; My keys are in the drawer.|Мои ключи в ящике.; I want a new bookcase.|Я хочу новый книжный шкаф.; The lamp is on the table.|Лампа на столе."
+ },
+ {
+  "id": "r-a1-29",
+  "lvl": "A1",
+  "t": "Куда и откуда",
+  "e": "➡️",
+  "w": "to|в|; from|из|; into|внутрь|; out of|из|; up|вверх|; down|вниз|; left|налево|; right|направо|; straight|прямо|; back|назад|",
+  "p": "I go to school.|Я иду в школу.; I come from work.|Я иду с работы.; Turn left, please.|Поверните налево, пожалуйста.; Go straight on.|Идите прямо.; He goes up the stairs.|Он поднимается по лестнице."
+ },
+ {
+  "id": "r-a1-30",
+  "lvl": "A1",
+  "t": "Простые действия",
+  "e": "🏃",
+  "w": "go|идти|; come|приходить|; eat|есть|; drink|пить|; sleep|спать|; read|читать|; write|писать|; run|бежать|; sit|сидеть|; stand|стоять|",
+  "p": "I go home.|Я иду домой.; Come here, please.|Идите сюда, пожалуйста.; I read a book every night.|Я читаю книгу каждый вечер.; She writes a letter.|Она пишет письмо.; Please sit down.|Пожалуйста, садитесь."
+ },
+ {
+  "id": "r-a1-31",
+  "lvl": "A1",
+  "t": "Друзья",
+  "e": "🤝",
+  "w": "friend|друг|; best friend|лучший друг|; neighbour|сосед|; meet|встречаться|; talk|разговаривать|; visit|навещать|; kind|добрый|; funny|весёлый|; together|вместе|; alone|один|",
+  "p": "He is my best friend.|Он мой лучший друг.; We meet on Saturday.|Мы встречаемся в субботу.; I visit my friend every week.|Я навещаю друга каждую неделю.; She is kind and funny.|Она добрая и весёлая.; Let's go together.|Пойдёмте вместе."
+ },
+ {
+  "id": "r-a2-01",
+  "lvl": "A2",
+  "t": "Знакомство на работе",
+  "e": "🤝",
+  "w": "introduce|представлять|; colleague|коллега|; manager|руководитель|; team|команда|; department|отдел|; welcome|приветствовать|; newcomer|новичок|; share|делиться|; project|проект|; schedule|расписание|",
+  "p": "Let me introduce myself.|Позвольте представиться.; I am the new manager.|Я новый руководитель.; Welcome to our team!|Добро пожаловать в нашу команду!; Which department do you work in?|В каком отделе вы работаете?; Nice to meet you all.|Рад познакомиться со всеми."
+ },
+ {
+  "id": "r-a2-02",
+  "lvl": "A2",
+  "t": "Рабочий день",
+  "e": "🗂️",
+  "w": "shift|смена|; deadline|срок сдачи|; task|задача|; report|отчёт|; salary|зарплата|; overtime|сверхурочные|; lunch break|обеденный перерыв|; commute|дорога на работу|; hire|нанимать|; resign|увольняться|",
+  "p": "My shift starts at eight.|Моя смена начинается в восемь.; I must finish the report today.|Я должен закончить отчёт сегодня.; The deadline is Friday.|Срок сдачи — пятница.; My commute takes an hour.|Дорога на работу занимает час.; I work overtime sometimes.|Иногда я работаю сверхурочно."
+ },
+ {
+  "id": "r-a2-03",
+  "lvl": "A2",
+  "t": "Расписание",
+  "e": "📅",
+  "w": "timetable|расписание|; arrive|прибывать|; depart|отправляться|; delay|задержка|; on time|вовремя|; platform|платформа|; gate|выход|; early|рано|; delayed|задерживается|; cancel|отменять|",
+  "p": "What time does the train depart?|Во сколько отправляется поезд?; The flight is delayed.|Рейс задерживается.; The bus arrives on time.|Автобус прибывает вовремя.; The meeting is cancelled.|Встреча отменена.; Which platform is it?|С какой платформы?"
+ },
+ {
+  "id": "r-a2-04",
+  "lvl": "A2",
+  "t": "Магазин электроники",
+  "e": "🔌",
+  "w": "laptop|ноутбук|; tablet|планшет|; headphones|наушники|; charger|зарядка|; camera|фотоаппарат|; speaker|колонка|; cable|кабель|; guarantee|гарантия|; discount|скидка|; receipt|чек|",
+  "p": "I am looking for a laptop.|Я ищу ноутбук.; Does it have a guarantee?|На него есть гарантия?; Do you have a charger for this phone?|У вас есть зарядка для этого телефона?; Can I get a discount?|Можно скидку?; Keep the receipt, please.|Сохраните чек, пожалуйста."
+ },
+ {
+  "id": "r-a2-05",
+  "lvl": "A2",
+  "t": "Супермаркет",
+  "e": "🛍️",
+  "w": "trolley|тележка|; aisle|проход|; shelf|полка|; checkout|касса|; queue|очередь|; bag|пакет|; offer|акция|; fresh|свежий|; frozen|замороженный|; label|этикетка|",
+  "p": "Where is the milk aisle?|Где отдел молока?; The queue is very long.|Очередь очень длинная.; Do you need a bag?|Вам нужен пакет?; These apples are on offer.|На эти яблоки акция.; Check the label, please.|Проверьте этикетку, пожалуйста."
+ },
+ {
+  "id": "r-a2-06",
+  "lvl": "A2",
+  "t": "Рецепты и готовка",
+  "e": "👩‍🍳",
+  "w": "recipe|рецепт|; ingredient|ингредиент|; chop|нарезать|; boil|варить|; fry|жарить|; bake|печь|; mix|смешивать|; pour|наливать|; add|добавлять|; oven|духовка|",
+  "p": "This recipe is easy.|Этот рецепт простой.; Chop the onion, please.|Нарежьте лук, пожалуйста.; Boil the water first.|Сначала вскипятите воду.; Add a little salt.|Добавьте немного соли.; Bake it for twenty minutes.|Выпекайте двадцать минут."
+ },
+ {
+  "id": "r-a2-07",
+  "lvl": "A2",
+  "t": "Заказ еды онлайн",
+  "e": "📱",
+  "w": "delivery|доставка|; order|заказ|; menu|меню|; courier|курьер|; address|адрес|; tip|чаевые|; app|приложение|; track|отслеживать|; spicy|острый|; takeaway|еда навынос|",
+  "p": "I want to order a pizza.|Я хочу заказать пиццу.; How long is the delivery?|Как долго доставка?; The courier is outside.|Курьер у двери.; Is this dish spicy?|Это блюдо острое?; Can I track my order?|Можно отследить заказ?"
+ },
+ {
+  "id": "r-a2-08",
+  "lvl": "A2",
+  "t": "Свидание",
+  "e": "💐",
+  "w": "date|свидание|; flowers|цветы|; dinner|ужин|; romantic|романтичный|; invite|приглашать|; kiss|поцелуй|; shy|застенчивый|; compliment|комплимент|; lovely|прекрасный|; love|любить|",
+  "p": "Would you like to have dinner with me?|Не хотите поужинать со мной?; These flowers are for you.|Эти цветы для вас.; You look lovely tonight.|Вы прекрасно выглядите сегодня.; I had a wonderful evening.|У меня был чудесный вечер.; I am a little shy.|Я немного стесняюсь."
+ },
+ {
+  "id": "r-a2-09",
+  "lvl": "A2",
+  "t": "Свадьба",
+  "e": "💍",
+  "w": "wedding|свадьба|; bride|невеста|; groom|жених|; ring|кольцо|; marry|жениться|; dress|платье|; guest|гость|; ceremony|церемония|; honeymoon|медовый месяц|; couple|пара|",
+  "p": "They are getting married.|Они женятся.; The bride looks beautiful.|Невеста выглядит прекрасно.; We are invited to the wedding.|Нас пригласили на свадьбу.; The ceremony starts at four.|Церемония начинается в четыре.; They go on honeymoon to Italy.|Они едут в Италию в медовый месяц."
+ },
+ {
+  "id": "r-a2-10",
+  "lvl": "A2",
+  "t": "Рождение ребёнка",
+  "e": "👶",
+  "w": "baby|малыш|; pregnant|беременная|; born|рождённый|; nurse|медсестра|; hospital|больница|; mother|мать|; father|отец|; name|называть|; congratulate|поздравлять|; newborn|новорождённый|",
+  "p": "She is going to have a baby.|У неё будет ребёнок.; The baby was born yesterday.|Ребёнок родился вчера.; What is the baby's name?|Как зовут малыша?; Congratulations on your new baby!|Поздравляю с малышом!; The mother and baby are fine.|Мама и малыш чувствуют себя хорошо."
+ },
+ {
+  "id": "r-a2-11",
+  "lvl": "A2",
+  "t": "Школьные предметы",
+  "e": "📚",
+  "w": "subject|предмет|; maths|математика|; history|история|; geography|география|; biology|биология|; physics|физика|; chemistry|химия|; art|рисование|; music|музыка|; homework|домашнее задание|",
+  "p": "My favourite subject is history.|Мой любимый предмет — история.; I am good at maths.|Я силён в математике.; We have art on Tuesday.|У нас рисование во вторник.; I do my homework after school.|Я делаю уроки после школы.; Biology is difficult for me.|Биология даётся мне трудно."
+ },
+ {
+  "id": "r-a2-12",
+  "lvl": "A2",
+  "t": "Университет",
+  "e": "🎓",
+  "w": "university|университет|; lecture|лекция|; professor|профессор|; degree|степень|; course|курс|; library|библиотека|; campus|кампус|; semester|семестр|; scholarship|стипендия|; graduate|выпускник|",
+  "p": "I study at the university.|Я учусь в университете.; The lecture starts at ten.|Лекция начинается в десять.; I get a scholarship.|Я получаю стипендию.; She has a degree in medicine.|У неё степень по медицине.; I spend hours in the library.|Я провожу часы в библиотеке."
+ },
+ {
+  "id": "r-a2-13",
+  "lvl": "A2",
+  "t": "Экзамены",
+  "e": "📝",
+  "w": "exam|экзамен|; test|тест|; pass|сдать|; fail|провалить|; mark|оценка|; revise|повторять|; answer|ответ|; mistake|ошибка|; result|результат|; certificate|сертификат|",
+  "p": "I have an exam tomorrow.|У меня завтра экзамен.; I must revise the grammar.|Я должен повторить грамматику.; She passed the test.|Она сдала тест.; I made a few mistakes.|Я сделал несколько ошибок.; When do we get the results?|Когда будут результаты?"
+ },
+ {
+  "id": "r-a2-14",
+  "lvl": "A2",
+  "t": "Поездка на машине",
+  "e": "🚗",
+  "w": "petrol|бензин|; petrol station|заправка|; engine|двигатель|; tyre|шина|; speed|скорость|; fine|штраф|; licence|права|; map|карта|; parking|парковка|; traffic|пробка|",
+  "p": "I need some petrol.|Мне нужен бензин.; There is a lot of traffic.|Много машин на дороге.; Where can I park?|Где можно припарковаться?; Do not drive too fast.|Не езжайте слишком быстро.; I have a driving licence.|У меня есть водительские права."
+ },
+ {
+  "id": "r-a2-15",
+  "lvl": "A2",
+  "t": "Паспортный контроль",
+  "e": "🛂",
+  "w": "passport|паспорт|; visa|виза|; border|граница|; customs|таможня|; luggage|багаж|; declare|декларировать|; purpose|цель|; visit|визит|; tourist|турист|; stamp|штамп|",
+  "p": "Your passport, please.|Ваш паспорт, пожалуйста.; What is the purpose of your visit?|Какова цель вашего визита?; I am a tourist.|Я турист.; How long will you stay?|Как долго вы пробудете?; Do you have anything to declare?|Вам есть что декларировать?"
+ },
+ {
+  "id": "r-a2-16",
+  "lvl": "A2",
+  "t": "Потерянные вещи",
+  "e": "🔍",
+  "w": "lose|терять|; lost|потерянный|; find|находить|; wallet|кошелёк|; keys|ключи|; bag|сумка|; report|заявлять|; office|бюро|; describe|описывать|; reward|награда|",
+  "p": "I lost my wallet.|Я потерял кошелёк.; Have you seen my keys?|Вы не видели мои ключи?; Where is the lost property office?|Где бюро находок?; It is a small black bag.|Это маленькая чёрная сумка.; Please call me if you find it.|Позвоните мне, если найдёте."
+ },
+ {
+  "id": "r-a2-17",
+  "lvl": "A2",
+  "t": "Прогноз погоды",
+  "e": "🌦️",
+  "w": "forecast|прогноз|; temperature|температура|; degree|градус|; sunny|солнечно|; cloudy|облачно|; rainy|дождливо|; windy|ветрено|; storm|буря|; fog|туман|; humid|влажный|",
+  "p": "What is the weather forecast?|Какой прогноз погоды?; It will be sunny tomorrow.|Завтра будет солнечно.; The temperature is twenty degrees.|Температура двадцать градусов.; There will be a storm tonight.|Сегодня ночью будет буря.; It is cold and windy.|Холодно и ветрено."
+ },
+ {
+  "id": "r-a2-18",
+  "lvl": "A2",
+  "t": "Ферма",
+  "e": "🐄",
+  "w": "farm|ферма|; farmer|фермер|; cow|корова|; horse|лошадь|; sheep|овца|; pig|свинья|; chicken|курица|; field|поле|; barn|сарай|; harvest|урожай|",
+  "p": "My uncle has a farm.|У моего дяди есть ферма.; The cows are in the field.|Коровы на поле.; The farmer works from dawn.|Фермер работает с рассвета.; We harvest apples in autumn.|Осенью мы собираем яблоки.; The horse is very strong.|Лошадь очень сильная."
+ },
+ {
+  "id": "r-a2-19",
+  "lvl": "A2",
+  "t": "Зоопарк",
+  "e": "🦁",
+  "w": "zoo|зоопарк|; lion|лев|; elephant|слон|; monkey|обезьяна|; tiger|тигр|; giraffe|жираф|; cage|клетка|; feed|кормить|; dangerous|опасный|; wild|дикий|",
+  "p": "Let's go to the zoo.|Пойдёмте в зоопарк.; The elephant is huge.|Слон огромный.; Do not feed the animals.|Не кормите животных.; The monkeys are funny.|Обезьяны смешные.; Lions are dangerous.|Львы опасны."
+ },
+ {
+  "id": "r-a2-20",
+  "lvl": "A2",
+  "t": "Сад и огород",
+  "e": "🌻",
+  "w": "garden|сад|; plant|растение|; seed|семя|; grow|расти|; water|поливать|; weed|сорняк|; spade|лопата|; soil|почва|; vegetable|овощ|; lawn|газон|",
+  "p": "I work in the garden on Sundays.|По воскресеньям я работаю в саду.; We grow tomatoes.|Мы выращиваем помидоры.; Water the flowers, please.|Полейте цветы, пожалуйста.; The grass needs cutting.|Траву нужно подстричь.; I plant seeds in spring.|Весной я сажаю семена."
+ },
+ {
+  "id": "r-a2-21",
+  "lvl": "A2",
+  "t": "Ремонт дома",
+  "e": "🔨",
+  "w": "repair|ремонт|; paint|краска|; brush|кисть|; wall|стена|; hammer|молоток|; nail|гвоздь|; ladder|лестница|; tool|инструмент|; fix|чинить|; leak|протечка|",
+  "p": "We are repairing the flat.|Мы делаем ремонт в квартире.; I want to paint the walls white.|Я хочу покрасить стены в белый.; Can you fix the tap?|Вы можете починить кран?; There is a leak in the bathroom.|В ванной протечка.; I need a hammer and nails.|Мне нужны молоток и гвозди."
+ },
+ {
+  "id": "r-a2-22",
+  "lvl": "A2",
+  "t": "Соседи",
+  "e": "🏘️",
+  "w": "neighbour|сосед|; noise|шум|; loud|громкий|; quiet|тихий|; polite|вежливый|; borrow|занимать|; lend|одалживать|; complain|жаловаться|; apartment|квартира|; floor|этаж|",
+  "p": "My neighbour is very friendly.|Мой сосед очень дружелюбный.; The music is too loud.|Музыка слишком громкая.; Can I borrow your ladder?|Можно одолжить вашу лестницу?; I live on the third floor.|Я живу на третьем этаже.; Please keep it quiet at night.|Пожалуйста, соблюдайте тишину ночью."
+ },
+ {
+  "id": "r-a2-23",
+  "lvl": "A2",
+  "t": "Метро",
+  "e": "🚇",
+  "w": "metro|метро|; station|станция|; line|линия|; ticket|билет|; change|пересадка|; exit|выход|; entrance|вход|; escalator|эскалатор|; rush hour|час пик|; map|схема|",
+  "p": "Where is the nearest metro station?|Где ближайшая станция метро?; Change at the next station.|Пересядьте на следующей станции.; The metro is crowded in rush hour.|В час пик метро переполнено.; Which line goes to the centre?|Какая линия идёт в центр?; Mind the doors.|Осторожно, двери."
+ },
+ {
+  "id": "r-a2-24",
+  "lvl": "A2",
+  "t": "Театр",
+  "e": "🎭",
+  "w": "theatre|театр|; play|пьеса|; stage|сцена|; seat|место|; row|ряд|; interval|антракт|; audience|зрители|; actor|актёр|; applause|аплодисменты|; opera|опера|",
+  "p": "Two tickets for tonight, please.|Два билета на сегодня, пожалуйста.; Our seats are in the front row.|Наши места в первом ряду.; The play starts at seven.|Спектакль начинается в семь.; The audience loves the show.|Зрителям нравится спектакль.; There is a long interval.|Будет долгий антракт."
+ },
+ {
+  "id": "r-a2-25",
+  "lvl": "A2",
+  "t": "Выставка",
+  "e": "🖼️",
+  "w": "exhibition|выставка|; painting|картина|; artist|художник|; sculpture|скульптура|; gallery|галерея|; entrance|вход|; guide|гид|; collection|коллекция|; famous|известный|; admire|любоваться|",
+  "p": "We visit an exhibition today.|Сегодня мы идём на выставку.; The painting is beautiful.|Картина прекрасна.; Who is the artist?|Кто художник?; The gallery closes at six.|Галерея закрывается в шесть.; I admire her work.|Я восхищаюсь её работами."
+ },
+ {
+  "id": "r-a2-26",
+  "lvl": "A2",
+  "t": "Фотографии",
+  "e": "📸",
+  "w": "photo|фото|; camera|камера|; smile|улыбаться|; album|альбом|; picture|снимок|; portrait|портрет|; landscape|пейзаж|; flash|вспышка|; share|делиться|; memory|воспоминание|",
+  "p": "Can you take a photo of us?|Вы можете нас сфотографировать?; Smile, please!|Улыбнитесь, пожалуйста!; I love this old album.|Я люблю этот старый альбом.; It is a nice landscape.|Это красивый пейзаж.; I share photos with my family.|Я делюсь фото с семьёй."
+ },
+ {
+  "id": "r-a2-27",
+  "lvl": "A2",
+  "t": "Мой город",
+  "e": "🏙️",
+  "w": "city|город|; centre|центр|; square|площадь|; bridge|мост|; park|парк|; museum|музей|; market|рынок|; crowded|людный|; modern|современный|; old town|старый город|",
+  "p": "I live in a big city.|Я живу в большом городе.; The old town is very beautiful.|Старый город очень красив.; There is a market in the square.|На площади есть рынок.; The city is crowded in summer.|Летом город многолюден.; Our museum is famous.|Наш музей знаменит."
+ },
+ {
+  "id": "r-a2-28",
+  "lvl": "A2",
+  "t": "Моя страна",
+  "e": "🗺️",
+  "w": "country|страна|; capital|столица|; population|население|; river|река|; border|граница|; north|север|; south|юг|; east|восток|; west|запад|; nature|природа|",
+  "p": "My country is very large.|Моя страна очень большая.; The capital is a beautiful city.|Столица — красивый город.; The population is big.|Население большое.; The nature here is amazing.|Природа здесь потрясающая.; It is in the east of the country.|Это на востоке страны."
+ },
+ {
+  "id": "r-a2-29",
+  "lvl": "A2",
+  "t": "Простые новости",
+  "e": "📰",
+  "w": "news|новости|; newspaper|газета|; headline|заголовок|; report|сообщение|; event|событие|; accident|авария|; police|полиция|; election|выборы|; famous|известный|; interview|интервью|",
+  "p": "What is the news today?|Какие сегодня новости?; I read the newspaper every morning.|Я читаю газету каждое утро.; There was an accident on the road.|На дороге произошла авария.; The police are here.|Полиция здесь.; The interview was interesting.|Интервью было интересным."
+ },
+ {
+  "id": "r-a2-30",
+  "lvl": "A2",
+  "t": "Мечты и цели",
+  "e": "⭐",
+  "w": "dream|мечта|; goal|цель|; hope|надеяться|; plan|планировать|; future|будущее|; success|успех|; try|пытаться|; wish|желать|; career|карьера|; happy|счастливый|",
+  "p": "I have a big dream.|У меня большая мечта.; My goal is to learn English.|Моя цель — выучить английский.; I hope to travel a lot.|Я надеюсь много путешествовать.; She wants a good career.|Она хочет хорошую карьеру.; I wish you success.|Желаю вам успеха."
+ },
+ {
+  "id": "r-b1-01",
+  "lvl": "B1",
+  "t": "Резюме и карьера",
+  "e": "📄",
+  "w": "resume|резюме|; experience|опыт|; skill|навык|; qualification|квалификация|; apply|подавать заявку|; vacancy|вакансия|; reference|рекомендация|; employer|работодатель|; achievement|достижение|; career|карьера|",
+  "p": "I am applying for the vacancy of designer.|Я подаю заявку на вакансию дизайнера.; I have five years of experience.|У меня пять лет опыта.; My main skill is drawing.|Мой главный навык — рисование.; Could you send me a reference?|Не могли бы вы прислать рекомендацию?; I am proud of my achievements.|Я горжусь своими достижениями."
+ },
+ {
+  "id": "r-b1-02",
+  "lvl": "B1",
+  "t": "Удалённая работа",
+  "e": "🏠",
+  "w": "remote|удалённый|; freelance|фриланс|; deadline|срок|; flexible|гибкий|; video call|видеозвонок|; platform|платформа|; productive|продуктивный|; distraction|отвлечение|; invoice|счёт|; client|клиент|",
+  "p": "I work remotely from home.|Я работаю удалённо из дома.; My schedule is flexible.|У меня гибкий график.; We have a video call at noon.|У нас видеозвонок в полдень.; It is hard to avoid distractions.|Трудно избежать отвлечений.; I send the invoice to the client.|Я отправляю счёт клиенту."
+ },
+ {
+  "id": "r-b1-03",
+  "lvl": "B1",
+  "t": "Стартапы и бизнес",
+  "e": "🚀",
+  "w": "startup|стартап|; investor|инвестор|; profit|прибыль|; customer|клиент|; product|продукт|; market|рынок|; budget|бюджет|; competitor|конкурент|; launch|запускать|; risk|риск|",
+  "p": "He wants to launch a startup.|Он хочет запустить стартап.; We need an investor.|Нам нужен инвестор.; The profit is growing.|Прибыль растёт.; Our main competitor is bigger.|Наш главный конкурент крупнее.; It is a big risk, but worth it.|Это большой риск, но он того стоит."
+ },
+ {
+  "id": "r-b1-04",
+  "lvl": "B1",
+  "t": "Социальные сети",
+  "e": "📲",
+  "w": "follower|подписчик|; post|публикация|; like|лайк|; comment|комментарий|; profile|профиль|; share|делиться|; privacy|приватность|; trend|тренд|; viral|вирусный|; addicted|зависимый|",
+  "p": "She has ten thousand followers.|У неё десять тысяч подписчиков.; I post a drawing every day.|Я публикую рисунок каждый день.; Check your privacy settings.|Проверьте настройки приватности.; The video went viral.|Видео стало вирусным.; I think I am addicted to my phone.|Кажется, я зависим от телефона."
+ },
+ {
+  "id": "r-b1-05",
+  "lvl": "B1",
+  "t": "Онлайн-покупки и возвраты",
+  "e": "📦",
+  "w": "online|онлайн|; delivery|доставка|; refund|возврат денег|; return|возвращать|; damaged|повреждённый|; size|размер|; review|отзыв|; parcel|посылка|; tracking number|номер отслеживания|; exchange|обмен|",
+  "p": "I ordered it online.|Я заказал это онлайн.; The parcel arrived damaged.|Посылка пришла повреждённой.; I would like a refund.|Я хотел бы вернуть деньги.; It is the wrong size.|Это неправильный размер.; Can I exchange it for a larger one?|Можно обменять на больший?"
+ },
+ {
+  "id": "r-b1-06",
+  "lvl": "B1",
+  "t": "Банковские карты и кредиты",
+  "e": "💳",
+  "w": "account|счёт|; balance|баланс|; transfer|перевод|; loan|кредит|; interest|процент|; debt|долг|; deposit|вклад|; withdraw|снимать|; PIN|ПИН-код|; fee|комиссия|",
+  "p": "I want to open an account.|Я хочу открыть счёт.; What is my balance?|Каков мой баланс?; I need to transfer some money.|Мне нужно перевести деньги.; The interest on this loan is high.|Процент по этому кредиту высокий.; There is a small fee.|Взимается небольшая комиссия."
+ },
+ {
+  "id": "r-b1-07",
+  "lvl": "B1",
+  "t": "Страхование",
+  "e": "🛡️",
+  "w": "insurance|страховка|; policy|полис|; claim|требование|; cover|покрывать|; damage|ущерб|; premium|взнос|; accident|несчастный случай|; theft|кража|; contract|договор|; compensation|компенсация|",
+  "p": "I need travel insurance.|Мне нужна туристическая страховка.; Does it cover medical costs?|Это покрывает медицинские расходы?; I want to make a claim.|Я хочу подать требование.; The policy is valid for a year.|Полис действует год.; They paid me compensation.|Мне выплатили компенсацию."
+ },
+ {
+  "id": "r-b1-08",
+  "lvl": "B1",
+  "t": "Аренда и ипотека",
+  "e": "🏡",
+  "w": "rent|аренда|; landlord|арендодатель|; tenant|арендатор|; mortgage|ипотека|; deposit|залог|; lease|договор аренды|; furnished|меблированный|; utilities|коммунальные услуги|; buy|покупать|; property|недвижимость|",
+  "p": "How much is the rent?|Сколько стоит аренда?; The flat is furnished.|Квартира меблирована.; Are utilities included?|Коммунальные услуги включены?; I pay a deposit of one month.|Я вношу залог в один месяц.; They took out a mortgage.|Они взяли ипотеку."
+ },
+ {
+  "id": "r-b1-09",
+  "lvl": "B1",
+  "t": "Переезд",
+  "e": "📦",
+  "w": "move|переезжать|; pack|упаковывать|; box|коробка|; unpack|распаковывать|; removal|перевозка|; address|адрес|; settle|обосноваться|; miss|скучать|; homesick|тоска по дому|; neighbourhood|район|",
+  "p": "We are moving next month.|Мы переезжаем в следующем месяце.; I must pack everything.|Мне нужно всё упаковать.; It takes time to settle in.|Нужно время, чтобы обосноваться.; I miss my old neighbourhood.|Я скучаю по старому району.; She feels homesick.|Ей грустно без дома."
+ },
+ {
+  "id": "r-b1-10",
+  "lvl": "B1",
+  "t": "Культурные различия",
+  "e": "🌐",
+  "w": "culture|культура|; custom|обычай|; tradition|традиция|; habit|привычка|; respect|уважение|; polite|вежливый|; rude|грубый|; stranger|незнакомец|; foreigner|иностранец|; adapt|приспосабливаться|",
+  "p": "Every culture has its customs.|У каждой культуры свои обычаи.; It is rude to be late in some countries.|В некоторых странах опаздывать невежливо.; I try to respect local traditions.|Я стараюсь уважать местные традиции.; Foreigners often feel confused at first.|Иностранцы поначалу часто теряются.; It is easy to adapt to new things.|К новому легко приспособиться."
+ },
+ {
+  "id": "r-b1-11",
+  "lvl": "B1",
+  "t": "Традиции и праздники мира",
+  "e": "🎎",
+  "w": "festival|фестиваль|; parade|парад|; costume|костюм|; ritual|ритуал|; celebrate|праздновать|; ancestor|предок|; custom|обычай|; lantern|фонарь|; feast|пир|; generation|поколение|",
+  "p": "The festival lasts three days.|Фестиваль длится три дня.; People wear traditional costumes.|Люди носят традиционные костюмы.; This ritual is very old.|Этот ритуал очень стар.; Families celebrate together.|Семьи празднуют вместе.; Traditions pass from generation to generation.|Традиции передаются из поколения в поколение."
+ },
+ {
+  "id": "r-b1-12",
+  "lvl": "B1",
+  "t": "Кухни мира",
+  "e": "🍜",
+  "w": "cuisine|кухня|; dish|блюдо|; spice|специя|; flavour|вкус|; traditional|традиционный|; vegetarian|вегетарианский|; taste|пробовать|; portion|порция|; chef|повар|; speciality|фирменное блюдо|",
+  "p": "I love Italian cuisine.|Я люблю итальянскую кухню.; What is the speciality of the house?|Какое у вас фирменное блюдо?; The dish is too spicy for me.|Это блюдо слишком острое для меня.; Do you have vegetarian options?|У вас есть вегетарианские блюда?; The portions are generous.|Порции щедрые."
+ },
+ {
+  "id": "r-b1-13",
+  "lvl": "B1",
+  "t": "Путешествие налегке",
+  "e": "🎒",
+  "w": "backpack|рюкзак|; hostel|хостел|; budget|бюджет|; route|маршрут|; hitchhike|ездить автостопом|; explore|исследовать|; local|местный|; souvenir|сувенир|; itinerary|маршрут поездки|; adventure|приключение|",
+  "p": "I travel with a small backpack.|Я путешествую с небольшим рюкзаком.; We stay in cheap hostels.|Мы останавливаемся в дешёвых хостелах.; I like to explore local places.|Я люблю исследовать местные места.; We have a flexible itinerary.|У нас гибкий маршрут.; It was a real adventure.|Это было настоящее приключение."
+ },
+ {
+  "id": "r-b1-14",
+  "lvl": "B1",
+  "t": "Походы и кемпинг",
+  "e": "🏕️",
+  "w": "hiking|поход|; trail|тропа|; tent|палатка|; sleeping bag|спальный мешок|; compass|компас|; campfire|костёр|; summit|вершина|; blister|мозоль|; supplies|припасы|; weather|погода|",
+  "p": "We go hiking every summer.|Мы ходим в походы каждое лето.; The trail is steep.|Тропа крутая.; Don't forget the sleeping bags.|Не забудьте спальные мешки.; We reach the summit at noon.|Мы доберёмся до вершины в полдень.; Check the weather before you go.|Проверьте погоду перед выходом."
+ },
+ {
+  "id": "r-b1-15",
+  "lvl": "B1",
+  "t": "Экстрим и приключения",
+  "e": "🪂",
+  "w": "extreme|экстремальный|; thrill|острые ощущения|; parachute|парашют|; climb|взбираться|; dive|нырять|; brave|храбрый|; helmet|шлем|; instructor|инструктор|; adrenaline|адреналин|; safety|безопасность|",
+  "p": "I want to try skydiving.|Я хочу попробовать прыжки с парашютом.; It was a real thrill.|Это были настоящие острые ощущения.; Always wear a helmet.|Всегда надевайте шлем.; The instructor explains the safety rules.|Инструктор объясняет правила безопасности.; You are very brave!|Вы очень храбрый!"
+ },
+ {
+  "id": "r-b1-16",
+  "lvl": "B1",
+  "t": "Фестивали и концерты",
+  "e": "🎤",
+  "w": "concert|концерт|; band|группа|; stage|сцена|; crowd|толпа|; ticket|билет|; lyrics|текст песни|; tour|тур|; festival|фестиваль|; headliner|хедлайнер|; encore|бис|",
+  "p": "I bought two tickets for the concert.|Я купил два билета на концерт.; The crowd was amazing.|Толпа была потрясающей.; The band is on tour.|Группа в туре.; Everybody sang along to the lyrics.|Все подпевали словам.; They played an encore.|Они сыграли на бис."
+ },
+ {
+  "id": "r-b1-17",
+  "lvl": "B1",
+  "t": "Фотография",
+  "e": "📷",
+  "w": "lens|объектив|; light|свет|; angle|ракурс|; focus|фокус|; exposure|экспозиция|; composition|композиция|; shadow|тень|; frame|кадр|; edit|редактировать|; portrait|портрет|",
+  "p": "The light is perfect here.|Здесь идеальный свет.; Try a different angle.|Попробуйте другой ракурс.; The photo is out of focus.|Фото не в фокусе.; I edit my pictures at night.|Я редактирую снимки по ночам.; Good composition makes a photo special.|Хорошая композиция делает фото особенным."
+ },
+ {
+  "id": "r-b1-18",
+  "lvl": "B1",
+  "t": "Цвет и композиция",
+  "e": "🎨",
+  "w": "contrast|контраст|; harmony|гармония|; warm|тёплый|; cool|холодный|; balance|баланс|; texture|текстура|; outline|контур|; background|фон|; foreground|передний план|; proportion|пропорция|",
+  "p": "I use warm colours for this picture.|Я использую для этой картины тёплые цвета.; The contrast is too strong.|Контраст слишком сильный.; The background is a bit empty.|Фон немного пустой.; The proportions are not right.|Пропорции не совсем верные.; This texture looks real.|Эта текстура выглядит как настоящая."
+ },
+ {
+  "id": "r-b1-19",
+  "lvl": "B1",
+  "t": "Дизайн и мода",
+  "e": "👗",
+  "w": "fashion|мода|; style|стиль|; trend|тренд|; designer|дизайнер|; fabric|ткань|; pattern|узор|; collection|коллекция|; fit|сидеть по фигуре|; elegant|элегантный|; casual|повседневный|",
+  "p": "She has her own style.|У неё свой стиль.; This fabric is soft and light.|Эта ткань мягкая и лёгкая.; The new collection is amazing.|Новая коллекция великолепна.; I prefer casual clothes.|Я предпочитаю повседневную одежду.; The jacket fits perfectly.|Куртка сидит идеально."
+ },
+ {
+  "id": "r-b1-20",
+  "lvl": "B1",
+  "t": "Архитектура",
+  "e": "🏛️",
+  "w": "building|здание|; architect|архитектор|; tower|башня|; castle|замок|; column|колонна|; arch|арка|; style|стиль|; skyscraper|небоскрёб|; design|проект|; ancient|древний|",
+  "p": "The architect designed this tower.|Этот небоскрёб спроектировал архитектор.; The castle is very ancient.|Замок очень древний.; I love the arches in this church.|Я люблю арки в этой церкви.; The style is modern.|Стиль современный.; It is the tallest building in the city.|Это самое высокое здание в городе."
+ },
+ {
+  "id": "r-b1-21",
+  "lvl": "B1",
+  "t": "История города",
+  "e": "🏰",
+  "w": "history|история|; century|век|; ruins|руины|; monument|памятник|; war|война|; king|король|; empire|империя|; legend|легенда|; found|основывать|; heritage|наследие|",
+  "p": "The city was founded in the tenth century.|Город был основан в десятом веке.; These ruins are very old.|Эти руины очень старые.; There is a monument in the square.|На площади стоит памятник.; It is part of our cultural heritage.|Это часть нашего культурного наследия.; There is an old legend about this place.|Об этом месте есть старая легенда."
+ },
+ {
+  "id": "r-b1-22",
+  "lvl": "B1",
+  "t": "Волонтёрство",
+  "e": "🙌",
+  "w": "volunteer|волонтёр|; help|помощь|; community|сообщество|; charity|благотворительность|; donate|жертвовать|; organise|организовывать|; cause|дело|; support|поддерживать|; shelter|приют|; fundraise|собирать средства|",
+  "p": "I volunteer at an animal shelter.|Я волонтёр в приюте для животных.; We raise money for charity.|Мы собираем деньги на благотворительность.; It feels good to help people.|Приятно помогать людям.; She donates every month.|Она жертвует каждый месяц.; Our community needs support.|Нашему сообществу нужна поддержка."
+ },
+ {
+  "id": "r-b1-23",
+  "lvl": "B1",
+  "t": "Права и обязанности",
+  "e": "⚖️",
+  "w": "right|право|; duty|обязанность|; law|закон|; citizen|гражданин|; vote|голосовать|; rule|правило|; fair|справедливый|; freedom|свобода|; punish|наказывать|; respect|уважать|",
+  "p": "Every citizen has rights and duties.|У каждого гражданина есть права и обязанности.; It is my right to vote.|У меня есть право голоса.; We must obey the law.|Мы должны соблюдать закон.; Everyone should be treated fairly.|Ко всем следует относиться справедливо.; Freedom is important to me.|Свобода важна для меня."
+ },
+ {
+  "id": "r-b1-24",
+  "lvl": "B1",
+  "t": "Сломалась техника",
+  "e": "🔧",
+  "w": "broken|сломанный|; repair|ремонт|; technician|мастер|; spare part|запчасть|; switch on|включать|; switch off|выключать|; fault|неисправность|; warranty|гарантия|; replace|заменять|; wire|провод|",
+  "p": "My washing machine is broken.|Моя стиральная машина сломалась.; Can you send a technician?|Вы можете прислать мастера?; It does not switch on.|Она не включается.; Is it still under warranty?|Она ещё на гарантии?; We need to replace this part.|Нужно заменить эту деталь."
+ },
+ {
+  "id": "r-b1-25",
+  "lvl": "B1",
+  "t": "Сервис и жалобы",
+  "e": "📞",
+  "w": "customer service|служба поддержки|; complaint|жалоба|; manager|менеджер|; apologise|извиняться|; compensation|компенсация|; solve|решать|; wait|ждать|; waste|тратить впустую|; rude|грубый|; satisfied|довольный|",
+  "p": "I would like to make a complaint.|Я хотел бы подать жалобу.; I have been waiting for an hour.|Я жду уже час.; The staff were rude to me.|Персонал был груб со мной.; We apologise for the problem.|Мы приносим извинения за проблему.; I am not satisfied with the service.|Я не удовлетворён обслуживанием."
+ },
+ {
+  "id": "r-b1-26",
+  "lvl": "B1",
+  "t": "Защита животных",
+  "e": "🐼",
+  "w": "wildlife|дикая природа|; extinct|вымерший|; endangered|находящийся под угрозой|; habitat|среда обитания|; protect|защищать|; reserve|заповедник|; hunt|охотиться|; pollution|загрязнение|; species|вид|; save|спасать|",
+  "p": "Many species are endangered.|Многие виды находятся под угрозой.; We must protect wildlife.|Мы должны защищать дикую природу.; The reserve is a safe place for animals.|Заповедник — безопасное место для животных.; Pollution destroys their habitat.|Загрязнение разрушает их среду обитания.; We can save these animals.|Мы можем спасти этих животных."
+ },
+ {
+  "id": "r-b1-27",
+  "lvl": "B1",
+  "t": "Память и обучение",
+  "e": "🧠",
+  "w": "memory|память|; remember|помнить|; forget|забывать|; revise|повторять|; repeat|повторять|; concentrate|концентрироваться|; understand|понимать|; method|метод|; progress|прогресс|; effort|усилие|",
+  "p": "I have a bad memory for names.|У меня плохая память на имена.; I forget words quickly.|Я быстро забываю слова.; It helps to repeat every day.|Помогает повторять каждый день.; I cannot concentrate today.|Сегодня я не могу сосредоточиться.; You are making great progress.|Вы делаете большие успехи."
+ },
+ {
+  "id": "r-b1-28",
+  "lvl": "B1",
+  "t": "Выбор профессии",
+  "e": "🧭",
+  "w": "profession|профессия|; choose|выбирать|; interest|интерес|; talent|талант|; training|обучение|; salary|зарплата|; demand|спрос|; internship|стажировка|; mentor|наставник|; opportunity|возможность|",
+  "p": "It is hard to choose a profession.|Трудно выбрать профессию.; I follow my interests.|Я следую своим интересам.; She has a great talent for drawing.|У неё большой талант к рисованию.; This job is in high demand.|Эта профессия очень востребована.; An internship is a good opportunity.|Стажировка — хорошая возможность."
+ },
+ {
+  "id": "r-b2-01",
+  "lvl": "B2",
+  "t": "Опорно-двигательная система",
+  "e": "🦴",
+  "w": "skeleton|скелет|; joint|сустав|; muscle|мышца|; tendon|сухожилие|; ligament|связка|; fracture|перелом|; spine|позвоночник|; skull|череп|; ribcage|грудная клетка|; cartilage|хрящ|",
+  "p": "The human skeleton has two hundred and six bones.|В человеческом скелете двести шесть костей.; He suffered a fracture of the wrist.|Он получил перелом запястья.; The tendon connects muscle to bone.|Сухожилие соединяет мышцу с костью.; Cartilage protects the joints.|Хрящ защищает суставы.; She has a problem with her spine.|У неё проблема с позвоночником."
+ },
+ {
+  "id": "r-b2-02",
+  "lvl": "B2",
+  "t": "Эндокринная система",
+  "e": "🧬",
+  "w": "hormone|гормон|; gland|железа|; thyroid|щитовидная железа|; insulin|инсулин|; pituitary|гипофиз|; adrenaline|адреналин|; metabolism|обмен веществ|; secrete|выделять|; deficiency|недостаточность|; regulate|регулировать|",
+  "p": "Hormones regulate many body functions.|Гормоны регулируют многие функции организма.; The thyroid controls metabolism.|Щитовидная железа управляет обменом веществ.; Insulin lowers blood sugar.|Инсулин снижает уровень сахара в крови.; The gland secretes a hormone.|Железа вырабатывает гормон.; A hormone deficiency can cause fatigue.|Недостаток гормона может вызвать усталость."
+ },
+ {
+  "id": "r-b2-03",
+  "lvl": "B2",
+  "t": "Иммунитет и вирусы",
+  "e": "🦠",
+  "w": "immune system|иммунная система|; virus|вирус|; bacteria|бактерии|; infection|инфекция|; antibody|антитело|; vaccine|вакцина|; symptom|симптом|; fever|жара|; contagious|заразный|; recover|выздоравливать|",
+  "p": "The immune system fights infections.|Иммунная система борется с инфекциями.; The virus spreads quickly.|Вирус быстро распространяется.; Vaccines train the body to produce antibodies.|Вакцины учат организм вырабатывать антитела.; The disease is highly contagious.|Болезнь очень заразна.; He recovered after a week.|Он выздоровел через неделю."
+ },
+ {
+  "id": "r-b2-04",
+  "lvl": "B2",
+  "t": "Кожа и дерматология",
+  "e": "🧴",
+  "w": "skin|кожа|; rash|сыпь|; allergy|аллергия|; itch|зуд|; scar|шрам|; wound|рана|; ointment|мазь|; sunburn|солнечный ожог|; acne|акне|; mole|родинка|",
+  "p": "I have a rash on my arm.|У меня сыпь на руке.; The ointment reduces the itching.|Мазь уменьшает зуд.; Protect your skin from the sun.|Защищайте кожу от солнца.; The wound will leave a scar.|Рана оставит шрам.; The doctor checked the mole.|Врач осмотрел родинку."
+ },
+ {
+  "id": "r-b2-05",
+  "lvl": "B2",
+  "t": "Зрение и слух",
+  "e": "👁️",
+  "w": "eyesight|зрение|; hearing|слух|; lens|хрусталик|; retina|сетчатка|; glasses|очки|; contact lenses|контактные линзы|; eardrum|барабанная перепонка|; deaf|глухой|; blind|слепой|; examination|осмотр|",
+  "p": "My eyesight is getting worse.|Моё зрение ухудшается.; I need stronger glasses.|Мне нужны более сильные очки.; The retina sends signals to the brain.|Сетчатка посылает сигналы в мозг.; Loud music can damage your hearing.|Громкая музыка может повредить слух.; He had an eye examination.|Ему проверили глаза."
+ },
+ {
+  "id": "r-b2-06",
+  "lvl": "B2",
+  "t": "Хронические болезни",
+  "e": "🩺",
+  "w": "chronic|хронический|; diabetes|диабет|; hypertension|гипертония|; asthma|астма|; arthritis|артрит|; diagnosis|диагноз|; treatment|лечение|; condition|состояние|; manage|контролировать|; relapse|рецидив|",
+  "p": "He lives with a chronic condition.|Он живёт с хроническим заболеванием.; Diabetes requires careful management.|Диабет требует тщательного контроля.; Hypertension is common in older adults.|Гипертония часто встречается у пожилых.; The diagnosis was a shock.|Диагноз был шоком.; Regular treatment prevents a relapse.|Регулярное лечение предотвращает рецидив."
+ },
+ {
+  "id": "r-b2-07",
+  "lvl": "B2",
+  "t": "Первая помощь",
+  "e": "🚑",
+  "w": "first aid|первая помощь|; bleeding|кровотечение|; bandage|повязка|; burn|ожог|; unconscious|без сознания|; pulse|пульс|; resuscitation|реанимация|; choke|подавиться|; ambulance|скорая помощь|; shock|шок|",
+  "p": "Call an ambulance immediately.|Немедленно вызовите скорую.; Apply a bandage to stop the bleeding.|Наложите повязку, чтобы остановить кровотечение.; Check his pulse.|Проверьте его пульс.; She was unconscious for a minute.|Она была без сознания минуту.; Everyone should learn basic first aid.|Каждый должен знать основы первой помощи."
+ },
+ {
+  "id": "r-b2-08",
+  "lvl": "B2",
+  "t": "Профилактика и вакцинация",
+  "e": "💉",
+  "w": "prevention|профилактика|; vaccination|вакцинация|; screening|обследование|; checkup|осмотр|; risk factor|фактор риска|; immunity|иммунитет|; dose|доза|; booster|повторная прививка|; side effect|побочный эффект|; epidemic|эпидемия|",
+  "p": "Prevention is better than cure.|Профилактика лучше лечения.; I need a booster dose.|Мне нужна повторная прививка.; Regular checkups save lives.|Регулярные осмотры спасают жизни.; The vaccine has few side effects.|У вакцины мало побочных эффектов.; The epidemic is under control.|Эпидемия под контролем."
+ },
+ {
+  "id": "r-b2-09",
+  "lvl": "B2",
+  "t": "Психология: восприятие",
+  "e": "👀",
+  "w": "perception|восприятие|; sensation|ощущение|; stimulus|стимул|; illusion|иллюзия|; attention|внимание|; pattern|образ|; bias|предвзятость|; interpret|интерпретировать|; threshold|порог|; subjective|субъективный|",
+  "p": "Perception is not always accurate.|Восприятие не всегда точно.; Optical illusions trick the brain.|Оптические иллюзии обманывают мозг.; We interpret stimuli based on experience.|Мы интерпретируем стимулы, исходя из опыта.; Each person has a different threshold of pain.|У каждого свой болевой порог.; Our judgement can be subjective.|Наше суждение может быть субъективным."
+ },
+ {
+  "id": "r-b2-10",
+  "lvl": "B2",
+  "t": "Психология: память",
+  "e": "🗃️",
+  "w": "short-term memory|кратковременная память|; long-term memory|долговременная память|; encode|кодировать|; retrieve|извлекать|; recall|вспоминать|; recognition|узнавание|; forgetting|забывание|; rehearsal|повторение|; interference|интерференция|; cue|подсказка|",
+  "p": "Short-term memory is limited.|Кратковременная память ограничена.; We encode information in different ways.|Мы кодируем информацию по-разному.; A smell can serve as a retrieval cue.|Запах может служить подсказкой для воспоминания.; Rehearsal helps to remember facts.|Повторение помогает запоминать факты.; Interference makes it harder to recall.|Интерференция затрудняет вспоминание."
+ },
+ {
+  "id": "r-b2-11",
+  "lvl": "B2",
+  "t": "Психология: внимание",
+  "e": "🎯",
+  "w": "attention|внимание|; focus|сосредоточенность|; distraction|отвлечение|; multitask|многозадачность|; selective|избирательный|; alert|бдительный|; overload|перегрузка|; concentration|концентрация|; filter|фильтровать|; span|объём|",
+  "p": "Selective attention filters out noise.|Избирательное внимание отсеивает шум.; Multitasking reduces efficiency.|Многозадачность снижает эффективность.; Information overload is common today.|Информационная перегрузка сегодня обычное дело.; Her concentration was perfect.|Её концентрация была безупречной.; The attention span of children is short.|Объём внимания у детей небольшой."
+ },
+ {
+  "id": "r-b2-12",
+  "lvl": "B2",
+  "t": "Психология: мышление",
+  "e": "💭",
+  "w": "reasoning|рассуждение|; decision|решение|; judgement|суждение|; heuristic|эвристика|; logic|логика|; problem-solving|решение проблем|; intuition|интуиция|; assumption|предположение|; creativity|креативность|; insight|озарение|",
+  "p": "People often rely on heuristics.|Люди часто полагаются на эвристики.; Intuition can be useful but misleading.|Интуиция бывает полезной, но обманчивой.; Creativity requires flexible thinking.|Креативность требует гибкого мышления.; He made a decision based on logic.|Он принял решение, опираясь на логику.; The solution came to her in a flash of insight.|Решение пришло к ней в момент озарения."
+ },
+ {
+  "id": "r-b2-13",
+  "lvl": "B2",
+  "t": "Стресс и совладание",
+  "e": "🧘",
+  "w": "stress|стресс|; coping|совладание|; anxiety|тревога|; burnout|выгорание|; resilience|устойчивость|; relaxation|расслабление|; trigger|триггер|; mindfulness|осознанность|; overwhelmed|подавленный|; support|поддержка|",
+  "p": "She copes with stress through exercise.|Она справляется со стрессом с помощью спорта.; Burnout is common among doctors.|Выгорание часто встречается у врачей.; Mindfulness helps me relax.|Осознанность помогает мне расслабиться.; I feel overwhelmed by work.|Я чувствую себя подавленным из-за работы.; Social support builds resilience.|Социальная поддержка укрепляет устойчивость."
+ },
+ {
+  "id": "r-b2-14",
+  "lvl": "B2",
+  "t": "Тревога и депрессия",
+  "e": "🌧️",
+  "w": "anxiety|тревога|; depression|депрессия|; panic|паника|; mood|настроение|; sadness|грусть|; insomnia|бессонница|; therapy|терапия|; medication|лекарства|; symptom|симптом|; recover|выздоравливать|",
+  "p": "Anxiety can affect daily life.|Тревога может влиять на повседневную жизнь.; Depression is more than just sadness.|Депрессия — это больше, чем просто грусть.; He suffers from insomnia.|Он страдает бессонницей.; Therapy helped her to recover.|Терапия помогла ей поправиться.; Please talk to a specialist about your symptoms.|Пожалуйста, обсудите симптомы со специалистом."
+ },
+ {
+  "id": "r-b2-15",
+  "lvl": "B2",
+  "t": "Психология: привязанность",
+  "e": "🤱",
+  "w": "attachment|привязанность|; caregiver|опекун|; secure|надёжный|; anxious|тревожный|; avoidant|избегающий|; bond|связь|; separation|разлука|; trust|доверие|; infant|младенец|; comfort|утешение|",
+  "p": "Early attachment shapes later relationships.|Ранняя привязанность формирует будущие отношения.; A secure child trusts the caregiver.|Ребёнок с надёжной привязанностью доверяет опекуну.; Separation causes distress in infants.|Разлука вызывает у младенцев сильный стресс.; The bond between mother and child is strong.|Связь между матерью и ребёнком сильна.; Comfort helps a baby feel safe.|Утешение помогает малышу чувствовать себя в безопасности."
+ },
+ {
+  "id": "r-b2-16",
+  "lvl": "B2",
+  "t": "Конфликт и общение",
+  "e": "💬",
+  "w": "conflict|конфликт|; misunderstanding|недопонимание|; compromise|компромисс|; negotiate|договариваться|; assertive|уверенный|; listen|слушать|; blame|обвинять|; resolve|разрешать|; tone|тон|; feedback|обратная связь|",
+  "p": "Conflicts are a part of life.|Конфликты — часть жизни.; We need to find a compromise.|Нам нужно найти компромисс.; Don't blame others for your mistakes.|Не обвиняйте других в своих ошибках.; Active listening reduces misunderstandings.|Активное слушание уменьшает недопонимание.; Give feedback in a calm tone.|Давайте обратную связь спокойным тоном."
+ },
+ {
+  "id": "r-b2-17",
+  "lvl": "B2",
+  "t": "Групповая психология",
+  "e": "👥",
+  "w": "group|группа|; norm|норма|; conformity|конформизм|; role|роль|; peer pressure|давление сверстников|; cooperation|сотрудничество|; leader|лидер|; cohesion|сплочённость|; bystander|свидетель|; stereotype|стереотип|",
+  "p": "People often follow group norms.|Люди часто следуют групповым нормам.; Peer pressure is strong in teenagers.|Давление сверстников сильно у подростков.; Cohesion improves team performance.|Сплочённость повышает эффективность команды.; The bystander effect is well documented.|Эффект свидетеля хорошо описан.; Stereotypes can be harmful.|Стереотипы могут быть вредными."
+ },
+ {
+  "id": "r-b2-18",
+  "lvl": "B2",
+  "t": "Лидерство",
+  "e": "🧭",
+  "w": "leadership|лидерство|; vision|видение|; delegate|делегировать|; motivate|мотивировать|; authority|авторитет|; responsibility|ответственность|; inspire|вдохновлять|; accountable|ответственный|; strategy|стратегия|; empower|наделять полномочиями|",
+  "p": "A good leader inspires the team.|Хороший лидер вдохновляет команду.; She knows how to delegate tasks.|Она умеет делегировать задачи.; Leadership requires responsibility.|Лидерство требует ответственности.; He has a clear vision for the company.|У него чёткое видение для компании.; Leaders should be accountable for results.|Лидеры должны отвечать за результаты."
+ },
+ {
+  "id": "r-b2-19",
+  "lvl": "B2",
+  "t": "Климат и экология",
+  "e": "🌍",
+  "w": "climate change|изменение климата|; emission|выброс|; greenhouse gas|парниковый газ|; global warming|глобальное потепление|; renewable|возобновляемый|; sustainable|устойчивый|; carbon footprint|углеродный след|; drought|засуха|; flood|наводнение|; biodiversity|биоразнообразие|",
+  "p": "Climate change affects the whole planet.|Изменение климата влияет на всю планету.; We must reduce carbon emissions.|Мы должны сократить выбросы углерода.; Renewable energy is the future.|Возобновляемая энергия — это будущее.; The region suffers from drought.|Регион страдает от засухи.; Biodiversity is declining.|Биоразнообразие сокращается."
+ },
+ {
+  "id": "r-b2-20",
+  "lvl": "B2",
+  "t": "Энергетика",
+  "e": "⚡",
+  "w": "energy|энергия|; solar|солнечный|; wind power|энергия ветра|; nuclear|ядерный|; fuel|топливо|; electricity|электричество|; supply|поставка|; consumption|потребление|; efficient|эффективный|; grid|сеть|",
+  "p": "Solar power is becoming cheaper.|Солнечная энергия дешевеет.; Many countries use nuclear energy.|Многие страны используют ядерную энергию.; Energy consumption is rising.|Потребление энергии растёт.; We need more efficient appliances.|Нам нужна более эффективная техника.; The power grid failed last night.|Вчера ночью вышла из строя энергосеть."
+ },
+ {
+  "id": "r-b2-21",
+  "lvl": "B2",
+  "t": "Образование и школа",
+  "e": "🏫",
+  "w": "curriculum|программа|; pupil|школьник|; compulsory|обязательный|; tuition|обучение|; assessment|оценивание|; discipline|дисциплина|; academic|академический|; literacy|грамотность|; dropout|отсев|; attainment|успеваемость|",
+  "p": "Education is compulsory until sixteen.|Образование обязательно до шестнадцати лет.; The curriculum was reformed.|Учебная программа была реформирована.; Teachers use different forms of assessment.|Учителя применяют разные формы оценивания.; Literacy rates have improved.|Уровень грамотности вырос.; The dropout rate is high.|Доля отчисленных высока."
+ },
+ {
+  "id": "r-b2-22",
+  "lvl": "B2",
+  "t": "Здравоохранение",
+  "e": "🏥",
+  "w": "healthcare|здравоохранение|; waiting list|список ожидания|; public|государственный|; private|частный|; insurance|страхование|; GP|терапевт|; referral|направление|; specialist|специалист|; funding|финансирование|; reform|реформа|",
+  "p": "Healthcare is free in some countries.|В некоторых странах здравоохранение бесплатное.; The waiting list is very long.|Список ожидания очень длинный.; My GP gave me a referral.|Терапевт дал мне направление.; The hospital needs more funding.|Больнице нужно больше финансирования.; Many people prefer private clinics.|Многие предпочитают частные клиники."
+ },
+ {
+  "id": "r-b2-23",
+  "lvl": "B2",
+  "t": "Урбанизация",
+  "e": "🏙️",
+  "w": "urbanisation|урбанизация|; suburb|пригород|; infrastructure|инфраструктура|; overcrowded|переполненный|; housing|жильё|; commute|ездить на работу|; congestion|пробки|; planning|планирование|; pollution|загрязнение|; amenities|удобства|",
+  "p": "Urbanisation is growing worldwide.|Урбанизация растёт по всему миру.; The city is overcrowded.|Город переполнен.; Housing is very expensive.|Жильё очень дорогое.; Traffic congestion is a daily problem.|Пробки — ежедневная проблема.; Better planning is needed.|Нужно лучшее планирование."
+ },
+ {
+  "id": "r-b2-24",
+  "lvl": "B2",
+  "t": "Миграция",
+  "e": "🧳",
+  "w": "migration|миграция|; immigrant|иммигрант|; refugee|беженец|; asylum|убежище|; integrate|интегрироваться|; border|граница|; citizenship|гражданство|; settle|селиться|; discrimination|дискриминация|; multicultural|многокультурный|",
+  "p": "Migration changes societies.|Миграция меняет общества.; Many refugees seek asylum.|Многие беженцы ищут убежища.; It is hard to integrate in a new culture.|Трудно интегрироваться в новую культуру.; She applied for citizenship.|Она подала заявление на гражданство.; Discrimination must be stopped.|Дискриминацию надо останавливать."
+ },
+ {
+  "id": "r-b2-25",
+  "lvl": "B2",
+  "t": "Глобализация",
+  "e": "🌐",
+  "w": "globalisation|глобализация|; trade|торговля|; export|экспорт|; import|импорт|; multinational|транснациональный|; outsourcing|аутсорсинг|; tariff|пошлина|; competition|конкуренция|; economy|экономика|; interconnected|взаимосвязанный|",
+  "p": "Globalisation connects economies.|Глобализация связывает экономики.; The country exports cars.|Страна экспортирует автомобили.; Multinational companies dominate the market.|Транснациональные компании доминируют на рынке.; Tariffs make imports expensive.|Пошлины делают импорт дорогим.; The world is more interconnected than ever.|Мир взаимосвязан как никогда."
+ },
+ {
+  "id": "r-b2-26",
+  "lvl": "B2",
+  "t": "Реклама и маркетинг",
+  "e": "📢",
+  "w": "advertisement|реклама|; brand|бренд|; campaign|кампания|; target audience|целевая аудитория|; slogan|слоган|; promote|продвигать|; consumer|потребитель|; loyalty|лояльность|; persuade|убеждать|; market research|исследование рынка|",
+  "p": "The campaign targets young people.|Кампания нацелена на молодёжь.; The slogan is easy to remember.|Слоган легко запомнить.; Brands compete for consumers.|Бренды борются за потребителей.; Advertising can persuade us to buy.|Реклама может убедить нас купить.; Customer loyalty is valuable.|Лояльность клиентов ценна."
+ },
+ {
+  "id": "r-b2-27",
+  "lvl": "B2",
+  "t": "Бизнес-стратегия",
+  "e": "♟️",
+  "w": "strategy|стратегия|; objective|цель|; competitive advantage|конкурентное преимущество|; merger|слияние|; shareholder|акционер|; revenue|выручка|; expansion|расширение|; stakeholder|заинтересованная сторона|; forecast|прогноз|; restructure|реструктурировать|",
+  "p": "We need a clear strategy.|Нам нужна чёткая стратегия.; The company plans an expansion in Asia.|Компания планирует расширение в Азии.; Revenue increased by ten percent.|Выручка выросла на десять процентов.; The merger was approved by shareholders.|Слияние одобрили акционеры.; Competitive advantage is key to success.|Конкурентное преимущество — ключ к успеху."
+ },
+ {
+  "id": "r-b2-28",
+  "lvl": "B2",
+  "t": "Финансы и инвестиции",
+  "e": "📈",
+  "w": "invest|инвестировать|; stock|акция|; bond|облигация|; portfolio|портфель|; dividend|дивиденд|; inflation|инфляция|; savings|сбережения|; risk|риск|; return|доходность|; recession|рецессия|",
+  "p": "I invest a part of my salary.|Я инвестирую часть зарплаты.; Stocks are risky but profitable.|Акции рискованны, но прибыльны.; Inflation reduces the value of savings.|Инфляция снижает ценность сбережений.; The portfolio includes bonds and stocks.|В портфель входят облигации и акции.; The economy entered a recession.|Экономика вошла в рецессию."
+ },
+ {
+  "id": "r-b2-29",
+  "lvl": "B2",
+  "t": "Рисунок: свет и тень",
+  "e": "🕯️",
+  "w": "shading|тушёвка|; highlight|блик|; shadow|тень|; contour|контур|; hatching|штриховка|; tone|тон|; volume|объём|; light source|источник света|; depth|глубина|; sketch|набросок|",
+  "p": "Shading gives the drawing volume.|Тушёвка придаёт рисунку объём.; The light source is on the left.|Источник света слева.; Add a highlight on the nose.|Добавьте блик на нос.; Use hatching for the darker areas.|Используйте штриховку для тёмных участков.; This sketch has real depth.|У этого наброска настоящая глубина."
+ },
+ {
+  "id": "r-c1-01",
+  "lvl": "C1",
+  "t": "Нейронаука: нейромедиаторы",
+  "e": "⚗️",
+  "w": "neurotransmitter|нейромедиатор|; synapse|синапс|; dopamine|дофамин|; serotonin|серотонин|; receptor|рецептор|; reuptake|обратный захват|; inhibition|торможение|; excitation|возбуждение|; plasticity|пластичность|; cortex|кора|",
+  "p": "Dopamine plays a key role in reward processing.|Дофамин играет ключевую роль в обработке вознаграждения.; Serotonin reuptake inhibitors are widely prescribed.|Ингибиторы обратного захвата серотонина широко назначаются.; Synaptic plasticity underlies learning.|Синаптическая пластичность лежит в основе обучения.; The balance between excitation and inhibition is crucial.|Баланс между возбуждением и торможением крайне важен.; Receptors determine how a cell responds.|Рецепторы определяют, как клетка реагирует."
+ },
+ {
+  "id": "r-c1-02",
+  "lvl": "C1",
+  "t": "Психопатология",
+  "e": "🧩",
+  "w": "disorder|расстройство|; etiology|этиология|; comorbidity|коморбидность|; prevalence|распространённость|; onset|начало|; remission|ремиссия|; prognosis|прогноз|; vulnerability|уязвимость|; psychosis|психоз|; diagnostic criteria|диагностические критерии|",
+  "p": "The etiology of the disorder remains unclear.|Этиология расстройства остаётся неясной.; Comorbidity complicates the diagnosis.|Коморбидность усложняет диагностику.; The onset typically occurs in late adolescence.|Начало обычно приходится на позднюю юность.; The patient has been in remission for two years.|Пациент находится в ремиссии два года.; The prognosis depends on early intervention.|Прогноз зависит от раннего вмешательства."
+ },
+ {
+  "id": "r-c1-03",
+  "lvl": "C1",
+  "t": "Психотерапевтические подходы",
+  "e": "🛋️",
+  "w": "cognitive-behavioural|когнитивно-поведенческий|; psychodynamic|психодинамический|; therapeutic alliance|терапевтический альянс|; exposure|экспозиция|; intervention|вмешательство|; insight|инсайт|; resistance|сопротивление|; transference|перенос|; efficacy|эффективность|; adherence|приверженность|",
+  "p": "The therapeutic alliance predicts outcomes.|Терапевтический альянс предсказывает результаты.; Exposure therapy is effective for phobias.|Экспозиционная терапия эффективна при фобиях.; The patient showed resistance to change.|Пациент проявил сопротивление изменениям.; Treatment adherence was poor.|Приверженность лечению была низкой.; Psychodynamic approaches focus on unconscious conflict.|Психодинамические подходы сосредоточены на бессознательном конфликте."
+ },
+ {
+  "id": "r-c1-04",
+  "lvl": "C1",
+  "t": "Исследовательские методы",
+  "e": "🔬",
+  "w": "hypothesis|гипотеза|; variable|переменная|; sample|выборка|; control group|контрольная группа|; correlation|корреляция|; causation|причинность|; bias|смещение|; replication|воспроизведение|; significance|значимость|; methodology|методология|",
+  "p": "Correlation does not imply causation.|Корреляция не означает причинность.; The sample was not representative.|Выборка была нерепрезентативной.; The findings failed to replicate.|Результаты не удалось воспроизвести.; The results were statistically significant.|Результаты были статистически значимыми.; The methodology has serious limitations.|У методологии серьёзные ограничения."
+ },
+ {
+  "id": "r-c1-05",
+  "lvl": "C1",
+  "t": "Статистика",
+  "e": "📊",
+  "w": "mean|среднее|; median|медиана|; variance|дисперсия|; deviation|отклонение|; distribution|распределение|; outlier|выброс|; confidence interval|доверительный интервал|; probability|вероятность|; regression|регрессия|; margin of error|погрешность|",
+  "p": "The median is less sensitive to outliers.|Медиана менее чувствительна к выбросам.; The distribution is skewed to the right.|Распределение смещено вправо.; The confidence interval is quite wide.|Доверительный интервал довольно широк.; The margin of error is three percent.|Погрешность составляет три процента.; Regression analysis revealed a strong link.|Регрессионный анализ выявил сильную связь."
+ },
+ {
+  "id": "r-c1-06",
+  "lvl": "C1",
+  "t": "Философия",
+  "e": "🦉",
+  "w": "existence|существование|; consciousness|сознание|; free will|свобода воли|; reason|разум|; ethics|этика|; moral|нравственный|; truth|истина|; perception|восприятие|; argument|аргумент|; paradox|парадокс|",
+  "p": "Philosophers debate the nature of consciousness.|Философы спорят о природе сознания.; Does free will really exist?|Существует ли свобода воли на самом деле?; The argument rests on a false premise.|Аргумент основан на ложной посылке.; This paradox has puzzled thinkers for centuries.|Этот парадокс веками занимал мыслителей.; Truth is rarely simple.|Истина редко бывает простой."
+ },
+ {
+  "id": "r-c1-07",
+  "lvl": "C1",
+  "t": "Политика и власть",
+  "e": "🏛️",
+  "w": "government|правительство|; legislation|законодательство|; parliament|парламент|; election|выборы|; policy|политика|; opposition|оппозиция|; coalition|коалиция|; sovereignty|суверенитет|; democracy|демократия|; accountability|подотчётность|",
+  "p": "The government introduced new legislation.|Правительство внесло новое законодательство.; The coalition collapsed after the vote.|Коалиция распалась после голосования.; Democracy depends on accountability.|Демократия зависит от подотчётности.; The opposition criticised the policy.|Оппозиция раскритиковала эту политику.; National sovereignty is at stake.|На карту поставлен национальный суверенитет."
+ },
+ {
+  "id": "r-c1-08",
+  "lvl": "C1",
+  "t": "Право и суд",
+  "e": "⚖️",
+  "w": "court|суд|; verdict|вердикт|; defendant|ответчик|; plaintiff|истец|; evidence|доказательства|; testimony|показания|; jury|присяжные|; sentence|приговор|; appeal|апелляция|; liability|ответственность|",
+  "p": "The jury reached a unanimous verdict.|Присяжные вынесли единогласный вердикт.; The defendant pleaded not guilty.|Ответчик не признал вину.; The evidence was inadmissible.|Доказательства были недопустимы.; The company denied liability.|Компания отрицала ответственность.; They plan to appeal the sentence.|Они планируют обжаловать приговор."
+ },
+ {
+  "id": "r-c1-09",
+  "lvl": "C1",
+  "t": "Журналистика и медиа",
+  "e": "📰",
+  "w": "journalism|журналистика|; editor|редактор|; source|источник|; headline|заголовок|; bias|предвзятость|; censorship|цензура|; investigative|расследовательский|; coverage|освещение|; misinformation|дезинформация|; credibility|достоверность|",
+  "p": "Investigative journalism exposes corruption.|Расследовательская журналистика разоблачает коррупцию.; The coverage was heavily biased.|Освещение было крайне предвзятым.; Misinformation spreads faster than facts.|Дезинформация распространяется быстрее фактов.; Reporters protect their sources.|Журналисты защищают свои источники.; The outlet lost its credibility.|Издание потеряло доверие."
+ },
+ {
+  "id": "r-c1-10",
+  "lvl": "C1",
+  "t": "Лингвистика",
+  "e": "🗣️",
+  "w": "syntax|синтаксис|; semantics|семантика|; phonetics|фонетика|; dialect|диалект|; accent|акцент|; fluency|беглость|; acquisition|усвоение|; register|регистр|; vocabulary|лексика|; connotation|коннотация|",
+  "p": "Syntax studies sentence structure.|Синтаксис изучает структуру предложений.; The word has a negative connotation.|У слова негативная коннотация.; Language acquisition begins in infancy.|Усвоение языка начинается в младенчестве.; Dialects vary from region to region.|Диалекты различаются от региона к региону.; Fluency comes with extensive practice.|Беглость приходит с долгой практикой."
+ },
+ {
+  "id": "r-c1-11",
+  "lvl": "C1",
+  "t": "Перевод и межкультурная коммуникация",
+  "e": "🌍",
+  "w": "translation|перевод|; interpreter|устный переводчик|; nuance|нюанс|; equivalent|эквивалент|; literal|буквальный|; localisation|локализация|; context|контекст|; misinterpret|неправильно истолковать|; cross-cultural|межкультурный|; idiomatic|идиоматический|",
+  "p": "Literal translation often loses the nuance.|Буквальный перевод часто теряет нюанс.; There is no exact equivalent in English.|В английском нет точного эквивалента.; The message was easily misinterpreted.|Сообщение легко было истолковано неверно.; Context is essential for interpretation.|Контекст важен для интерпретации.; Cross-cultural awareness is a valuable skill.|Межкультурная осведомлённость — ценный навык."
+ },
+ {
+  "id": "r-c1-12",
+  "lvl": "C1",
+  "t": "Нейроэстетика и восприятие искусства",
+  "e": "🖼️",
+  "w": "aesthetics|эстетика|; perception|восприятие|; gaze|взгляд|; ambiguity|неоднозначность|; abstraction|абстракция|; evoke|вызывать|; viewer|зритель|; symmetry|симметрия|; visual cortex|зрительная кора|; appreciation|оценка|",
+  "p": "Aesthetics explores why we find things beautiful.|Эстетика исследует, почему мы находим вещи красивыми.; The painting evokes a strong emotional response.|Картина вызывает сильный эмоциональный отклик.; Abstraction invites multiple interpretations.|Абстракция допускает разные толкования.; The viewer's gaze follows the main lines.|Взгляд зрителя следует за главными линиями.; Symmetry is often perceived as pleasing.|Симметрия часто воспринимается как приятная."
+ },
+ {
+  "id": "r-c1-13",
+  "lvl": "C1",
+  "t": "Критика и анализ искусства",
+  "e": "🎭",
+  "w": "critique|критика|; interpretation|интерпретация|; symbolism|символизм|; movement|направление|; influence|влияние|; masterpiece|шедевр|; provocative|провокационный|; composition|композиция|; technique|техника|; retrospective|ретроспектива|",
+  "p": "The critic offered a sharp interpretation.|Критик предложил острую интерпретацию.; The work is rich in symbolism.|Работа богата символизмом.; The exhibition is a major retrospective.|Выставка — крупная ретроспектива.; The artist was influenced by the Impressionists.|На художника повлияли импрессионисты.; The painting is widely regarded as a masterpiece.|Картину широко считают шедевром."
+ },
+ {
+  "id": "r-c1-14",
+  "lvl": "C1",
+  "t": "Рынок искусства",
+  "e": "🏷️",
+  "w": "auction|аукцион|; gallery|галерея|; curator|куратор|; collector|коллекционер|; provenance|происхождение|; forgery|подделка|; commission|комиссия|; portfolio|портфолио|; patron|меценат|; valuation|оценка|",
+  "p": "The painting was sold at auction.|Картина была продана на аукционе.; The provenance of the work is well documented.|Происхождение работы хорошо задокументировано.; The expert proved it was a forgery.|Эксперт доказал, что это подделка.; The curator selected the pieces.|Куратор отобрал работы.; Wealthy patrons supported artists.|Богатые меценаты поддерживали художников."
+ },
+ {
+  "id": "r-c1-15",
+  "lvl": "C1",
+  "t": "Анатомия движения",
+  "e": "🏃",
+  "w": "posture|осанка|; gait|походка|; flexion|сгибание|; extension|разгибание|; rotation|вращение|; balance|равновесие|; mobility|подвижность|; coordination|координация|; stability|устойчивость|; range of motion|амплитуда движений|",
+  "p": "Poor posture strains the back.|Плохая осанка перегружает спину.; His gait was slightly unsteady.|Его походка была немного неустойчивой.; The joint has limited range of motion.|Подвижность сустава ограничена.; Coordination develops through practice.|Координация развивается с практикой.; Flexion and extension are opposite movements.|Сгибание и разгибание — противоположные движения."
+ },
+ {
+  "id": "r-c1-16",
+  "lvl": "C1",
+  "t": "Нефрология и мочевая система",
+  "e": "🫘",
+  "w": "kidney|почка|; urine|моча|; filtration|фильтрация|; dialysis|диализ|; renal failure|почечная недостаточность|; bladder|мочевой пузырь|; creatinine|креатинин|; fluid balance|водный баланс|; transplant|трансплантация|; stones|камни|",
+  "p": "The kidneys filter waste from the blood.|Почки фильтруют отходы из крови.; The patient requires dialysis three times a week.|Пациенту требуется диализ три раза в неделю.; Creatinine levels are elevated.|Уровень креатинина повышен.; He is on the waiting list for a transplant.|Он в списке ожидания на пересадку.; Maintaining fluid balance is essential.|Поддержание водного баланса необходимо."
+ },
+ {
+  "id": "r-c1-17",
+  "lvl": "C1",
+  "t": "Пульмонология",
+  "e": "🫁",
+  "w": "lung|лёгкое|; airway|дыхательные пути|; wheeze|хрипы|; cough|кашель|; pneumonia|пневмония|; oxygen saturation|сатурация|; inhaler|ингалятор|; chest X-ray|рентген грудной клетки|; shortness of breath|одышка|; spirometry|спирометрия|",
+  "p": "The patient complains of shortness of breath.|Пациент жалуется на одышку.; Oxygen saturation was ninety-two percent.|Сатурация составила девяносто два процента.; I can hear a wheeze on expiration.|Я слышу хрипы на выдохе.; The chest X-ray confirmed pneumonia.|Рентген грудной клетки подтвердил пневмонию.; Use the inhaler twice a day.|Пользуйтесь ингалятором дважды в день."
+ },
+ {
+  "id": "r-c1-18",
+  "lvl": "C1",
+  "t": "Гастроэнтерология",
+  "e": "🍽️",
+  "w": "stomach|желудок|; bowel|кишечник|; abdominal pain|боль в животе|; nausea|тошнота|; ulcer|язва|; inflammation|воспаление|; endoscopy|эндоскопия|; liver|печень|; bloating|вздутие|; digestion|пищеварение|",
+  "p": "She complains of abdominal pain after meals.|Она жалуется на боль в животе после еды.; Endoscopy revealed a stomach ulcer.|Эндоскопия выявила язву желудка.; The liver function tests are abnormal.|Печёночные пробы изменены.; He has had nausea for three days.|У него тошнота три дня.; Chronic inflammation damages the bowel.|Хроническое воспаление повреждает кишечник."
+ },
+ {
+  "id": "r-c1-19",
+  "lvl": "C1",
+  "t": "Неврология: осмотр",
+  "e": "🧠",
+  "w": "reflex|рефлекс|; seizure|судорожный приступ|; numbness|онемение|; tremor|тремор|; coordination|координация|; stroke|инсульт|; paralysis|паралич|; migraine|мигрень|; consciousness|сознание|; cranial nerves|черепные нервы|",
+  "p": "The reflexes are brisk and symmetrical.|Рефлексы живые и симметричные.; She reports numbness in her left hand.|Она сообщает об онемении левой руки.; The patient had a seizure this morning.|Утром у пациента был судорожный приступ.; We suspect a stroke.|Мы подозреваем инсульт.; The cranial nerves are intact.|Черепные нервы сохранны."
+ },
+ {
+  "id": "r-c1-20",
+  "lvl": "C1",
+  "t": "Онкология: коммуникация",
+  "e": "🎗️",
+  "w": "tumour|опухоль|; benign|доброкачественный|; malignant|злокачественный|; biopsy|биопсия|; metastasis|метастаз|; chemotherapy|химиотерапия|; radiotherapy|лучевая терапия|; staging|стадирование|; palliative|паллиативный|; survival rate|выживаемость|",
+  "p": "The biopsy showed a malignant tumour.|Биопсия показала злокачественную опухоль.; There is no evidence of metastasis.|Признаков метастазирования нет.; We will discuss the treatment options.|Мы обсудим варианты лечения.; The survival rate is encouraging.|Показатель выживаемости обнадёживает.; Palliative care focuses on comfort.|Паллиативная помощь направлена на комфорт."
+ },
+ {
+  "id": "r-c1-21",
+  "lvl": "C1",
+  "t": "Фармакология",
+  "e": "💊",
+  "w": "dosage|дозировка|; contraindication|противопоказание|; side effect|побочный эффект|; prescription|рецепт|; interaction|взаимодействие|; absorption|всасывание|; half-life|период полураспада|; tolerance|толерантность|; overdose|передозировка|; efficacy|эффективность|",
+  "p": "Check the dosage carefully.|Тщательно проверьте дозировку.; This drug is contraindicated in pregnancy.|Этот препарат противопоказан при беременности.; Drug interactions can be dangerous.|Лекарственные взаимодействия могут быть опасны.; The half-life of the drug is six hours.|Период полураспада препарата — шесть часов.; The overdose required urgent treatment.|Передозировка потребовала неотложного лечения."
+ },
+ {
+  "id": "r-c1-22",
+  "lvl": "C1",
+  "t": "Клиническое мышление",
+  "e": "🔍",
+  "w": "differential diagnosis|дифференциальный диагноз|; rule out|исключать|; presentation|клиническая картина|; red flag|тревожный признак|; history|анамнез|; examination|обследование|; investigation|исследование|; indication|показание|; deteriorate|ухудшаться|; manage|вести пациента|",
+  "p": "We must rule out a cardiac cause.|Нужно исключить сердечную причину.; The differential diagnosis includes several conditions.|Дифференциальный диагноз включает несколько состояний.; The presentation was atypical.|Клиническая картина была атипичной.; His condition may deteriorate rapidly.|Его состояние может быстро ухудшиться.; Red flags require urgent investigation.|Тревожные признаки требуют срочного обследования."
+ },
+ {
+  "id": "r-c1-23",
+  "lvl": "C1",
+  "t": "Журнальная статья в медицине",
+  "e": "📑",
+  "w": "abstract|аннотация|; cohort|когорта|; randomised|рандомизированный|; placebo|плацебо|; outcome|исход|; limitation|ограничение|; conclusion|вывод|; peer review|рецензирование|; publication|публикация|; meta-analysis|метаанализ|",
+  "p": "The abstract summarises the main findings.|Аннотация обобщает основные результаты.; This was a randomised placebo-controlled trial.|Это было рандомизированное плацебо-контролируемое исследование.; The study has several limitations.|У исследования есть несколько ограничений.; The meta-analysis included twelve trials.|Метаанализ включил двенадцать исследований.; The paper passed peer review.|Статья прошла рецензирование."
+ },
+ {
+  "id": "r-c1-24",
+  "lvl": "C1",
+  "t": "Научная конференция",
+  "e": "🎓",
+  "w": "conference|конференция|; keynote|основной доклад|; poster|постер|; panel|панель|; delegate|участник|; proceedings|сборник трудов|; submission|заявка|; session|секция|; discussion|обсуждение|; networking|налаживание контактов|",
+  "p": "She gave the keynote address.|Она выступила с основным докладом.; My abstract was accepted for the conference.|Мою аннотацию приняли на конференцию.; The panel discussion was lively.|Панельная дискуссия была оживлённой.; The poster session starts at noon.|Постерная секция начинается в полдень.; Networking is a key part of such events.|Налаживание контактов — важная часть таких мероприятий."
+ },
+ {
+  "id": "r-c1-25",
+  "lvl": "C1",
+  "t": "Дискуссия: согласие и несогласие",
+  "e": "🤝",
+  "w": "concede|уступать|; contend|утверждать|; counter|возражать|; reservation|оговорка|; common ground|точка соприкосновения|; valid|обоснованный|; undermine|подрывать|; reconcile|примирять|; stance|позиция|; objection|возражение|",
+  "p": "I concede that you have a point.|Признаю, что вы правы.; I have some reservations about this plan.|У меня есть оговорки по поводу этого плана.; We found common ground.|Мы нашли точку соприкосновения.; That objection is perfectly valid.|Это возражение вполне обоснованно.; His stance undermines the whole argument.|Его позиция подрывает весь аргумент."
+ },
+ {
+  "id": "r-c1-26",
+  "lvl": "C1",
+  "t": "Оттенки смысла: похожие слова",
+  "e": "🎚️",
+  "w": "subtle|тонкий|; implication|подтекст|; imply|подразумевать|; infer|делать вывод|; ambiguous|двусмысленный|; overtone|оттенок|; emphasise|подчёркивать|; downplay|преуменьшать|; nuance|нюанс|; blur|размывать|",
+  "p": "The remark carried a subtle implication.|Замечание несло тонкий подтекст.; I did not mean to imply that.|Я не хотел этого сказать.; We can infer the answer from the data.|Мы можем вывести ответ из данных.; The statement is deliberately ambiguous.|Заявление намеренно двусмысленно.; He tried to downplay the problem.|Он пытался преуменьшить проблему."
+ },
+ {
+  "id": "r-c1-27",
+  "lvl": "C1",
+  "t": "Идиомы о людях и характере",
+  "e": "🎭",
+  "w": "down-to-earth|приземлённый|; two-faced|двуличный|; thick-skinned|толстокожий|; level-headed|рассудительный|; bigheaded|самодовольный|; easygoing|покладистый|; stubborn|упрямый|; trustworthy|надёжный|; narrow-minded|ограниченный|; open-minded|непредвзятый|",
+  "p": "She is down-to-earth and honest.|Она приземлённая и честная.; He stayed level-headed in a crisis.|Он сохранял рассудительность в кризис.; A good critic must be thick-skinned.|Хороший критик должен быть толстокожим.; I find him a bit narrow-minded.|Он кажется мне несколько ограниченным.; She is an open-minded colleague.|Она непредвзятая коллега."
+ },
+ {
+  "id": "r-c1-28",
+  "lvl": "C1",
+  "t": "Сложные эмоции и состояния",
+  "e": "🌫️",
+  "w": "ambivalence|амбивалентность|; nostalgia|ностальгия|; melancholy|меланхолия|; resentment|обида|; remorse|раскаяние|; apathy|апатия|; euphoria|эйфория|; dread|страх|; relief|облегчение|; yearning|тоска|",
+  "p": "He felt a deep sense of nostalgia.|Он испытывал глубокую ностальгию.; She admitted her ambivalence about the move.|Она призналась в своей амбивалентности по поводу переезда.; A wave of relief washed over me.|Меня накрыла волна облегчения.; Apathy is a common symptom.|Апатия — частый симптом.; He felt remorse for his words.|Он раскаивался в своих словах."
+ }
 ]
